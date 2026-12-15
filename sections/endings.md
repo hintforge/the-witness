@@ -8,7 +8,7 @@ min-puzzle-tier: 2
 **last_reconciled:** 2026-12-09
 **research_run:** P1 (2026-12-09)
 
-Every row is late-game or higher; the alternate ending is a withheld discovery. Reference numbers resolve in the Sources table at the end.
+Every row is late-game or higher. Reference numbers resolve in the Sources table at the end.
 
 | Ending | How reached | Notes | tier | refs |
 |---|---|---|---|---|

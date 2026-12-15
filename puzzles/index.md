@@ -10,7 +10,7 @@ Note: the per-area files here describe what the panels are and how they work; th
 | Keyword / what the player sees | File | tier |
 |---|---|---|
 | Symbols, rules, "what does this mark mean", exceptions | [`panel_rules.md`](panel_rules.md) | none |
-| Fort courtyard, white shed, first gate, pillar and floor puzzle | [`entry_area.md`](entry_area.md) | none |
+| Fort courtyard, white shed, first gate | [`entry_area.md`](entry_area.md) | none |
 | Glass Factory, mirrored line, Symmetry Island, blue and yellow lines | [`glass_factory_symmetry_island.md`](glass_factory_symmetry_island.md) | none |
 | Sun, scratches, water and reflections, ship-wheel panels | [`desert_ruins.md`](desert_ruins.md) | progression |
 | Shadows, light on orange metal, timed door in the forest | [`shady_trees.md`](shady_trees.md) | progression |

@@ -56,11 +56,9 @@ Each independently testable relationship gets its own DEP row and audit. A genui
 
 | Date | Scope | Edges written | Edges proposed (pending) | Inconsistencies surfaced | Model |
 |------|-------|---------------|--------------------------|--------------------------|-------|
-| 2026-12-09 | full | 27 (DEP-001 to DEP-027) | 0 | 13 (2 resolved in a later doctor pass) | claude-sonnet-5-5, effort high |
+| 2026-12-09 | full | 27 (DEP-001 to DEP-027) | 0 | 13 (2 since resolved) | claude-sonnet-5-5, effort high |
 
 <!-- Inconsistencies surfaced: count from the per-edge convergence audit (stitch_and_zipper.md Phase B). Counts must be derived by reading this file, not recalled. A non-zero count requires an explicit chat call-out and, in the Corpus inconsistencies section below, either at least one populated row (inconsistencies still open) or, when every one was resolved in stitch step 5b and its row removed, the cell written as `N (resolved in 5b)`. -->
-
-Run note, 2026-12-09: every row under Corpus inconsistencies carries its own `tier` column (the strictest tier of anything it names), so the reader can hide a row until the player's dials cover it. The `Related DEP(s)` column in the first table is an addition the template allows.
 
 ## Corpus inconsistencies
 
@@ -68,7 +66,7 @@ Stitch's per-edge convergence audit (see [`stitch_and_zipper.md`](https://github
 
 | Detected | tier | Files | Conflicting values | Suspected authoritative source | Status |
 |----------|------|-------|--------------------|--------------------------------|--------|
-| 2026-12-09 | late-game | `nav/entry_area.md` (gates 6a, 6b, 8, 9), `nav/architecture.md` (lock rows 1 to 3, E9), `puzzles/entry_area.md` | The courtyard tower panel is said to have two exits (bottom frees the gate panel, top opens the cliffside door), yet the side gate is also opened by "the other switch" of the same panel; two exits cannot give three outcomes | none; needs a first-hand check or a fresh source read (doctor branch C) | open |
+| 2026-12-09 | late-game | `nav/entry_area.md` (gates 6a, 6b, 8, 9), `nav/architecture.md` (lock rows 1 to 3, E9), `puzzles/entry_area.md` | The courtyard tower panel is said to have two exits (bottom frees the gate panel, top opens the cliffside door), yet the side gate is also opened by "the other switch" of the same panel; two exits cannot give three outcomes | none; needs a first-hand check or a fresh source read | open |
 | 2026-12-09 | late-game | `items/audio_logs.md` (the Entry side-gate row), `nav/entry_area.md` (gates 8 and 9), `nav/architecture.md` (E9, lock row 3) | The audio-log table gives one Entry log by a broken wall and tree, reached by the top-wire (cliffside) condition, filed as the "side gate" row; the route files put an audio log behind each of the two gates, with the broken-wall-and-tree log behind the side gate | the wiki audio-log page (items file cites it); unread second source | open |
 | 2026-12-09 | story | `items/briefcases_and_videos.md` (first table against the P2 totals table), `nav/architecture.md` (lock row 21), `limitations.md` (Gaps) | Located briefcase vaults: six places are named in the first table, the totals table says 4 of 7 located, lock row 21 says 3 of 6 located, and the Gaps row says 4 of 7 | the wiki Briefcases page for the list; the totals table for what was confirmed in P2 pages | open |
 | 2026-12-09 | progression | `puzzles/town.md`, `nav/town.md` | The tower is said to have three doors by the puzzles file, from the wiki walkthrough, against four cables powering doors up the tower by the route file, from TrueAchievements | none; two different walkthroughs, neither first-hand | open |

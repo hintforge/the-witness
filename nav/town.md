@@ -8,7 +8,7 @@
 **Linear?:** no (four cables up the centre tower, mostly in any order)
 **Chapter:** none (open world)
 
-Names: Town, "Miasteczko" (GRYOnline), "Gorod" in a Russian guide. Entry: central, near the harbour pier and a concrete pier, reached on foot from most areas; the laser is in the centre tower. TrueAchievements says to take the Town last; GamePressure and a Russian echo of its text call the Mountain "similar to the Town" in using every puzzle type. Rows carry a `tier`; reference numbers resolve in the Sources table at the end.
+Names: Town, "Miasteczko" (GRYOnline), "Gorod" in a Russian guide. Entry: central, near the harbour pier and a concrete pier, reached on foot from most areas; the laser is in the centre tower. TrueAchievements says to take the Town last. Rows carry a `tier`; reference numbers resolve in the Sources table at the end.
 
 ## Entry and outgoing edges
 

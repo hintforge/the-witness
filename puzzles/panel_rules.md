@@ -22,7 +22,7 @@ The line-drawing rules the island teaches without text, plus documented exceptio
 | Tetris blocks (yellow): the region the line encloses must have the block shape; tilted groups may be rotated but not flipped; shapes cannot overlap. Introduced in the Marsh. Hollow blue blocks subtract blocks and never appear without yellow pieces; equal blue and yellow counts in a region make it valid whatever the shapes | progression | [2][29][21] |
 | Stars (also called suns): each star must share its region with exactly one other element of the same colour; mixed-colour pairs may share a region; an odd star can be satisfied by a same-colour square isolated from other squares of that colour. Introduced in the Treehouse | progression | [2][29][23] |
 | Elimination mark (also called jacks): it deletes one element in its region. First met in the Quarry. A hexagon dot may then be skipped if it is not walled off from the mark. It works on squares of any colour, tetris blocks and stars | progression | [2][29][24] |
-| Triangles: the cell must be touched by as many edges of the line as the triangles it shows (the Polish guide calls them arrow puzzles). They are scattered across the island with no tutorial area | progression | [2][37][34] |
+| Triangles: the cell must be touched by as many edges of the line as the triangles it shows (the Polish guide calls them arrow puzzles) | progression | [2][37][34] |
 | Panels can be physical constructors: the Keep's life-size puzzles are walked on platforms | progression | [20][6][31] |
 | Mountain "light bridge" panels draw physical walkways, and later puzzles are room-scale | late-game | [20][6][31] |
 

@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-09
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
-The first outdoor fort courtyard. Its panel chain opens the gate held by a laser force field; a white shed and a long panel beyond it teach hexagon dots and squares. TrueAchievements calls the opening stretch the Intro Castle plus tutorial areas T1 and T2. Tables carry a `tier` column; refs resolve in the Sources table at the end. P2 found no panel names either; the chain is three latch panels in the corner towers, a two-exit panel and the gate panel, laid out in `nav/entry_area.md` ([unlock-chain incomplete] for the pillar and floor puzzle's position).
+The first outdoor fort courtyard. Its panel chain opens the gate held by a laser force field; a white shed and a long panel beyond it teach hexagon dots and squares. TrueAchievements calls the opening stretch the Intro Castle plus a tutorial area, T1. Tables carry a `tier` column; refs resolve in the Sources table at the end. P2 found no panel names either; the chain is three latch panels in the corner towers, a two-exit panel and the gate panel, laid out in `nav/entry_area.md`.
 
 | Fact | tier | refs |
 |---|---|---|

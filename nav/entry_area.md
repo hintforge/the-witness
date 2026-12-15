@@ -49,7 +49,7 @@ _source: https://thewitness.fandom.com/wiki/Entry_Area , https://thewitness.fand
 | 3 | Courtyard laser gate: a force-field gate whose gate panel (a diamond grid beside it) is blocked by three latches, each with a cable running to a panel in a corner tower of the fort | none | [2][19][32][38] |
 | 4 | Latch 1: a sequence of three panels (progressively larger mazes); only a rounded end cap counts as an exit | none | [2][19] |
 | 5 | Latch 2: one panel with two start circles, only one of which connects to the exit | none | [2][19][38] |
-| 6a | Latch 3: one panel with two exits; only the bottom exit powers the cable that frees the gate panel | none | [2][19][32] |
+| 6a | Latch 3: one panel with two exits; solving it powers the cable that frees the gate panel | none | [2][19][32] |
 | 7 | Gate panel beside the gate: solvable once all three latches are open; GamePressure says the route drawn does not matter | none | [2][19][32] |
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://thewitness.fandom.com/wiki/Entry_Area , https://www.gamepressure.com/thewitness/walkthrough-the-fort-in/z6845e , https://stopgame.ru/show/81230/the_witness_prohozhdenie 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language] [translated from: Russian] for the StopGame page (the table carries its lowest count; rows 1 to 3 and 5 have three or more sources)
@@ -60,7 +60,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://thewitness.fandom.com/wiki/Entry_Area , https://www.gamepressure.com/thewitness/walkthrough-the-fort-in/z6845e 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 3 sources, 1 language]
 
-The courtyard chain is three latch panels in the three corner towers, a two-exit panel, then the gate panel. No source names the panels; positions are given only as "corner tower" and "behind the fort" ([unlock-chain incomplete]).
+The courtyard chain is three latch panels in the three corner towers, a two-exit panel, then the gate panel. No source names the panels; positions are given only as "corner tower" ([unlock-chain incomplete]).
 
 ## Further routes
 

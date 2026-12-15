@@ -6,7 +6,7 @@
 **stub_fetched:** 2026-12-09
 **recount:** fresh Steam fetch 2026-12-09
 
-The completeness receipt is `research_briefs/achievement_completeness_check.md`. The console release has its own separate list (table at the end of this file); it is not part of this PC / Steam guide's stub set.
+The console release has its own separate list (table at the end of this file); it is not part of this PC / Steam guide's stub set.
 
 ## Progression
 
@@ -33,7 +33,7 @@ enemy-tier 2, puzzle-tier 2
 
 Skill-bound entries are listed here.
 
-### Challenge (name unconfirmed on Steam)
+### Hidden achievement (name unconfirmed on Steam)
 
 - **id:** unknown (Steam shows no name or API name); the name "Challenge" comes from secondary sources
 - **hidden:** yes (Steam conceals its name and description until unlocked)
@@ -65,7 +65,7 @@ No `genre:` values are used in this guide.
 
 ## Sources
 
-- https://steamcommunity.com/achievements/210970 (canonical Steam list, fetched 2026-12-09; raw at `archive/research_raw/witness-p1-2026-12-09/11_steam_recount_at_ingestion.md`)
+- https://steamcommunity.com/achievements/210970 (canonical Steam list, fetched 2026-12-09)
 - https://www.gamepressure.com/thewitness/achievements-and-trophies/z6bf77 ([35])
 - https://www.gry-online.pl/poradniki/the-witness/trofea-i-osiagniecia/z8188fa ([39]; Polish)
 - https://www.trueachievements.com/game/The-Witness/walkthrough/1 ([28])

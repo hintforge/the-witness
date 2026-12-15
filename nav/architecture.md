@@ -40,7 +40,7 @@ _source: https://steamdb.info/app/210970/ , https://store.steampowered.com/app/2
 
 _source: https://store.steampowered.com/app/210970/The_Witness/ , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://thewitness.fandom.com/wiki/Getting_started 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 3 sources, 2 languages] [translated from: Polish] for the Polish page
 
-**Nodes** (zone-ids were minted by P1 for this guide; they are not game data):
+**Nodes** (zone ids are this guide's labels, not game names):
 
 | zone-id | Zone | Laser area | tier | refs |
 |---|---|---|---|---|
@@ -318,7 +318,7 @@ Every row names the matched key or unlock condition and a page, or records `key:
 
 | # | Lock location | Key required | Key source | Visible before key? | Notes | tier | refs |
 |---|---|---|---|---|---|---|---|
-| 1 | z-entry: courtyard laser force-field gate | Three latches, each fed by a corner-tower panel, then the gate panel | z-entry towers | yes (latches and cables are seen) | one tower panel has two exits | none | [p2-2][p2-19][p2-32][p2-38] |
+| 1 | z-entry: courtyard laser force-field gate | Three latches, each fed by a corner-tower panel, then the gate panel | z-entry towers | yes (latches and cables are seen) | | none | [p2-2][p2-19][p2-32][p2-38] |
 | 5 | z-glass: front door, blue-grid symmetry panel | Panel on the door | z-glass | yes | mirrored line | none | [p2-5][p2-21] |
 | 6 | z-glass to z-symm: first gate of the island | Three distorted tiles on the far face of the central construct | z-glass | yes (the gate is visible from the island) | the wire runs along the cliffsides | none | [p2-5][p2-20][p2-38] |
 | 7 | z-symm: upper gate | Sets A, B and C of the island | z-symm | yes | | progression | [p2-5][p2-38] |

@@ -43,7 +43,7 @@ _source: https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-09 · capture: br
 | Fact | tier | refs |
 |---|---|---|
 | Exception to the rule "finish every part of an area": the Keep needs only one of its two sides | progression | [9] |
-| The hedge mazes look like the Orchard only in colour; the glass floor paths are unique to the Keep | progression | [9][30] |
+| The glass floor paths are unique to the Keep | progression | [9][30] |
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/11 , https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en] (the second row has two sources, TrueAchievements and the wiki)
 
