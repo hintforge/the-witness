@@ -1,3 +1,7 @@
+---
+min-enemy-tier: 2
+min-puzzle-tier: 2
+---
 # Nav -- Mountain (z-mount, z-end)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->

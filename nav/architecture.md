@@ -179,7 +179,8 @@ _source: https://thewitness.fandom.com/wiki/Glass_Factory_(Walkthrough) , https:
 
 | zone-id | Canonical (console name) | Wiki name | Notes | tier | refs |
 |---|---|---|---|---|---|
-| z-mount | Endgame (achievement name) | Mountain ("The End" is its interior) | GamePressure "Mountain", GRYOnline "Gora" | late-game | [6][33][37][46] |
+| z-mount | (console name in a separate row) | Mountain ("The End" is its interior) | GamePressure "Mountain", GRYOnline "Gora" | late-game | [6][33][37][46] |
+| z-mount | Endgame (achievement name) | | | story | [33][46] |
 | z-caves | Challenge (achievement name) | Caves (Challenge) | GamePressure chapter "Challenge", GRYOnline "Wyzwanie" | story | [5][34][46] |
 
 _source: https://thewitness.fandom.com/wiki/Mountain_(Walkthrough) , https://thewitness.fandom.com/wiki/Caves_(Walkthrough) , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 3 sources, 2 languages] [translated from: Polish] for the GRYOnline names

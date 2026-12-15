@@ -1,7 +1,7 @@
-# Nav -- Underground start and Entry Area (z-start, z-entry, z-entry-side)
+# Nav -- Underground start and Entry Area (z-start, z-entry)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (the tutorial start; every laser area opens once its gate is passed)
