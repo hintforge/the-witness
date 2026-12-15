@@ -1,7 +1,7 @@
 # Nav -- Index
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 
 Sequential gate lists per zone. The persona consults files in this folder first for nav-class questions ("where do I go?", "how do I get to X?", "I'm stuck at Y", "I just entered <zone>").
 
@@ -11,13 +11,13 @@ Note: each zone file here has a same-zone file in `puzzles/` (what the panels ar
 
 ## Files in this folder
 
-Rows carry a `tier` (the `spoiler:` vocabulary, strictest content in the file).
+Rows carry a `tier` (the `spoiler:` vocabulary): the tier of the strictest name the row shows. A file can hold stricter rows than its index row; each of those carries its own tier.
 
 | File | Type | Linear? | tier | Status |
 |---|---|---|---|---|
 | [`architecture.md`](architecture.md) | zone graph + cascade outputs | n/a | none | research-integrated (P1, P2) |
 | [`localization.md`](localization.md) | landmark resolution toolkit | n/a | none | research-integrated (P2) |
-| [`entry_area.md`](entry_area.md) | z-start, z-entry, z-entry-side | yes | none | research-integrated (P2) |
+| [`entry_area.md`](entry_area.md) | z-start, z-entry | yes | none | research-integrated (P2) |
 | [`glass_factory.md`](glass_factory.md) | z-glass | yes | none | research-integrated (P2) |
 | [`symmetry_island.md`](symmetry_island.md) | z-symm | yes | progression | research-integrated (P2) |
 | [`desert_ruins.md`](desert_ruins.md) | z-desert | yes | progression | research-integrated (P2) |
@@ -30,7 +30,7 @@ Rows carry a `tier` (the `spoiler:` vocabulary, strictest content in the file).
 | [`jungle.md`](jungle.md) | z-jungle | yes | progression | research-integrated (P2) |
 | [`monastery.md`](monastery.md) | z-monast | yes | progression | research-integrated (P2) |
 | [`town.md`](town.md) | z-town | no | progression | research-integrated (P2) |
-| [`mountain.md`](mountain.md) | z-mount, z-end | yes | progression | research-integrated (P2) |
+| [`mountain.md`](mountain.md) | z-mount, z-end | yes | late-game | research-integrated (P2) |
 | [`orchard.md`](orchard.md) | z-orch | yes | late-game | research-integrated (P2) |
 | [`windmill.md`](windmill.md) | z-wind | yes | late-game | research-integrated (P2) |
 | [`shipwreck.md`](shipwreck.md) | z-ship | yes | late-game | research-integrated (P2) |

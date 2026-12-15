@@ -1,7 +1,7 @@
 # Nav -- Bunker / Greenhouse (z-bunker)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (laser area; console achievement "Bunker")
@@ -15,9 +15,9 @@ Names: Bunker (console), Greenhouse (wiki and TrueAchievements), "Szklarnia" (GR
 | Edge | To | Type | Condition | tier | refs |
 |---|---|---|---|---|---|
 | E34 | z-swamp | optional | Connection bridge to the Marsh | progression | [11][12] |
-| E11 | z-mount | story-gate | The Mountain is climbed on foot from the Bunker laser, around the cliffs | progression | [16] |
+| E11 | z-mount | story-gate | The Mountain is climbed on foot from the Bunker laser, around the cliffs | late-game | [16] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/14 , https://www.trueachievements.com/game/The-Witness/walkthrough/13 , https://www.trueachievements.com/game/The-Witness/walkthrough/18 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+_source: https://www.trueachievements.com/game/The-Witness/walkthrough/14 , https://www.trueachievements.com/game/The-Witness/walkthrough/13 , https://www.trueachievements.com/game/The-Witness/walkthrough/18 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 ## Sequential gates
 

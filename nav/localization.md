@@ -1,7 +1,7 @@
 # Localization toolkit -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P2 (2026-12-09)
 
 The persona reads this file when CHECKPOINT.md's `player_position.confidence < high`. It tells the persona how to ask the player where they are, and how to map their answer to a `current_zone` in `architecture.md`.
@@ -19,7 +19,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/3 , https
 
 | Surrogate | What it shows | tier | refs |
 |---|---|---|---|
-| The Lake | A model of the island near the Windmill and the Town (GRYOnline) or between the Shady Trees forest, the Town and the Quarry (wiki). Lantern = laser; fountain = monolith; flower = audio log (yellow flowers for the Caves); clam = vault (video code); triangular orange leaf = discarded panel (greyed when solved) | late-game | [23][35][42] |
+| The Lake | A model of the island near the Windmill and the Town (GRYOnline) or between the Shady Trees forest, the Town and the Quarry (wiki). Lantern = laser; fountain = monolith; flower = audio log; clam = vault (video code); triangular orange leaf = discarded panel (greyed when solved) | late-game | [23][35][42] |
 
 _source: https://thewitness.fandom.com/wiki/Lake , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 3 sources, 2 languages] [translated from: Polish] for the GRYOnline page
 
@@ -48,9 +48,9 @@ Each area has 3 to 6 landmarks that resolve to it; the last column says how to t
 | A large tree rising above the forest; a hidden path in the plants; a bamboo forest; a river behind the Monastery | z-jungle | The forest next to the Monastery; beach to the south | progression | [14] |
 | A closed front door with a tree panel at the back of the room; four pillars; a pile of rubble; a small building behind | z-monast | The Town church also has a Monastery-like panel; the Monastery is outside the Town | progression | [13][15] |
 | A tower in the centre with cables on its walls; a church; ruined buildings; a yellow-glass building; a roof with a rotating reflective panel; a concrete pier | z-town | Central, near the harbour pier | progression | [15][24][30] |
-| A summit with stone arches and human statues, snow; a box held by two statues | z-mount | Do not mistake the Bunker laser cliff for the summit; a large statue of a woman is passed on the way up | progression | [16][22][39] |
+| A summit with stone arches and human statues, snow; a box held by two statues | z-mount | Do not mistake the Bunker laser cliff for the summit; a large statue of a woman is passed on the way up | late-game | [16][22][39] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://www.trueachievements.com/game/The-Witness/walkthrough/7 , https://www.trueachievements.com/game/The-Witness/walkthrough/14 , https://thewitness.fandom.com/wiki/Entry_Area , https://thewitness.fandom.com/wiki/Glass_Factory , https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gamepressure.com/thewitness/walkthrough-waterside-workshop-in/z78465 , https://stopgame.ru/show/81230/the_witness_prohozhdenie 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en] [translated from: Russian] for the StopGame page (the entry, factory, Symmetry, Bunker, Keep, Desert, Town and Mountain rows have two or three sources; the Quarry, Shady, Marsh, Treehouse, Jungle and Monastery rows have one)
+_source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://www.trueachievements.com/game/The-Witness/walkthrough/7 , https://www.trueachievements.com/game/The-Witness/walkthrough/14 , https://thewitness.fandom.com/wiki/Entry_Area , https://thewitness.fandom.com/wiki/Glass_Factory , https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gamepressure.com/thewitness/walkthrough-waterside-workshop-in/z78465 , https://stopgame.ru/show/81230/the_witness_prohozhdenie 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en] [translated from: Russian] for the StopGame page (the entry, factory, Symmetry, Bunker, Keep, Desert, Town and Mountain rows have two or three sources; the Quarry, Shady, Marsh, Treehouse, Jungle and Monastery rows have one)
 
 | Landmark / feature | Resolves to zone-id | Notes | tier | refs |
 |---|---|---|---|---|

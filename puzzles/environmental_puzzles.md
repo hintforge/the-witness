@@ -5,7 +5,7 @@ min-puzzle-tier: 2
 # Puzzles traced in the world itself -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P1 (2026-12-09)
 
 This whole file is a withheld discovery: the game never says these puzzles exist. Every row is tier late-game or higher. Reference numbers resolve in the Sources table at the end. Per-symbol locations were read as text only (the wiki's screenshots were not read), so per-area location lists are [location inventory incomplete].
@@ -50,7 +50,7 @@ _source: https://thewitness.fandom.com/wiki/Desert_Obelisk , https://thewitness.
 | Bunker: 5 River-monolith ones use the Greenhouse windows and the walkways under the Mountain interior | late-game | [12] |
 | Monastery: 13 of the Monastery monolith's 20 are tied to this area (3 zen garden, 9 entrance and stairway, 1 front steps) | late-game | [13][38] |
 | Monastery: one (entrance side, symbol 6) is a limited opportunity: it needs the shutters to be closing as you start; redo the bonsai puzzle to retry | late-game | [13] |
-| Town: the Town monolith's 30 spread to the Entry Area, the Orchard, the Entry coast, the Town waterfront (the Challenge tunnel, an orange crate), the Town plaza and a side with the Desert-laser cloud and theatre-video ones | late-game | [16] |
+| Town: the Town monolith's 30 spread to the Entry Area, the Orchard, the Entry coast, the Town waterfront (a tunnel, an orange crate), the Town plaza and a side with the Desert-laser cloud and theatre-video ones | late-game | [16] |
 | Windmill: three of the Desert monolith's puzzles need you to ride the windmill blades after powering the windmill by drawing a path to the right; speedrunners note blade-cycle timing | late-game | [11][47] |
 | Shipwreck: seven plus three of the Tree House monolith's puzzles are aboard | late-game | [14] |
 | Entry Area: the floor puzzle solved wrongly on purpose (the line turns yellow) is needed for one Town-monolith puzzle in the flower wall | late-game | [10][16] |
@@ -66,7 +66,7 @@ _source: https://thewitness.fandom.com/wiki/Tree_House_Obelisk , https://thewitn
 | One needs the game finished and the Challenge tunnels open | story | [16] |
 | Timing windows: the Monastery shutter one, the windmill-blade ones, a Town video one that starts in moonlight and lasts about an hour, the Swamp sliding-platform ones, and Keep symbols 4 versus 5 | late-game | [13][11][16][12][14] |
 | Documented as only the 135 total by the wiki and a Steam save counter that cites it; no independent per-area total was found, and per-symbol images were not read | late-game | [4][49] |
-| A Steam player with all 135, the Challenge, the videos and the briefcases still showed 520 of 523 panels and could not find three; others report the same. The 100% count is not fully explained by any guide read | late-game | [49] |
+| A Steam player with all 135, the videos and the briefcases still showed 520 of 523 panels and could not find three; others report the same. The 100% count is not fully explained by any guide read | late-game | [49] |
 
 _source: https://thewitness.fandom.com/wiki/Town_Obelisk , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 , https://thewitness.fandom.com/wiki/Tree_House_Obelisk 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki] ([Single source -- verify · class:forum] for the last row; [Hypothesis -- unverified] for the completeness of per-symbol locations)
 
@@ -105,7 +105,7 @@ _source: dependencies.md DEP-012, DEP-013, DEP-014, DEP-015, DEP-016, DEP-018, D
 | [15] | https://thewitness.fandom.com/wiki/Quarry_Obelisk | late-game |
 | [16] | https://thewitness.fandom.com/wiki/Town_Obelisk | late-game |
 | [21] | https://thewitness.fandom.com/wiki/Swamp_(Walkthrough) | late-game |
-| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | late-game |
+| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | story |
 | [37] | https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf (Polish) | late-game |
 | [38] | https://www.gry-online.pl/poradniki/the-witness/sekrety/z8157ef (Polish) | late-game |
 | [41] | https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) | late-game |
@@ -113,4 +113,4 @@ _source: dependencies.md DEP-012, DEP-013, DEP-014, DEP-015, DEP-016, DEP-018, D
 | [49] | https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 | late-game |
 | [51] | https://www.pcgamer.com/great-moments-in-pc-gaming-spotting-your-first-environmental-puzzle-in-the-witness | late-game |
 
-_source: https://thewitness.fandom.com/wiki/Environmental_Puzzles 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Single source -- verify · class:community-wiki]
+_source: https://thewitness.fandom.com/wiki/Environmental_Puzzles 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]

@@ -1,7 +1,7 @@
 # Nav -- Desert Ruins (z-desert)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (laser area; console achievement "Desert Ruin")
@@ -47,11 +47,11 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/8 , https
 
 | Fact | tier | refs |
 |---|---|---|
-| An unredirected Desert laser makes the "all eleven" condition of the Caves fail | late-game | [16][29][40] |
+| An unredirected Desert laser makes the "all eleven" condition of the Caves fail | story | [16][29][40] |
 | Return: the elevator at the laser room, and a door at the back of the structure | progression | [6] |
 | The speedrun Safety Strats list a "Desert Latch Skip" (change the field of view while solving the laser panel) as a route shortcut | progression | [43] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 , https://thewitness.fandom.com/wiki/Caves , https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 , https://www.trueachievements.com/game/The-Witness/walkthrough/8 , https://www.speedrun.com/thewitness/guides/tso34 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:forum] (the first row has three sources, TrueAchievements, the wiki and a Steam thread; the second row is [Single source -- verify · class:editorial-en])
+_source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 , https://thewitness.fandom.com/wiki/Caves , https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 , https://www.trueachievements.com/game/The-Witness/walkthrough/8 , https://www.speedrun.com/thewitness/guides/tso34 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:forum] (the first row has three sources, TrueAchievements, the wiki and a Steam thread; the second row is [Single source -- verify · class:editorial-en])
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-007: the Desert laser needs the Town reflector turned before it reaches the Mountain.
 
@@ -63,9 +63,9 @@ _source: dependencies.md DEP-007 (derived from the files the row cites) 2026-12-
 |---|---|---|
 | [6] | https://www.trueachievements.com/game/The-Witness/walkthrough/8 | progression |
 | [16] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | late-game |
-| [29] | https://thewitness.fandom.com/wiki/Caves | late-game |
+| [29] | https://thewitness.fandom.com/wiki/Caves | story |
 | [30] | https://thewitness.fandom.com/wiki/Audio_Logs | late-game |
 | [40] | https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 | late-game |
 | [43] | https://www.speedrun.com/thewitness/guides/tso34 | progression |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/8 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
+_source: https://www.trueachievements.com/game/The-Witness/walkthrough/8 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:editorial-en]

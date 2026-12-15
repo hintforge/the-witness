@@ -1,7 +1,7 @@
 # Audio logs -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 Audio logs are the game's main collectible: recorded quotes from real scholars and thinkers, found on the island. The wiki and GRYOnline give different totals (P2 offers a reading of the difference at the end of this file, [Hypothesis -- unverified]; a second full per-log list was not read: [location inventory incomplete]). Rows carry a `tier`; the table tag carries the strictest. No log is permanently missable in any source read (Hypothesis, unverified). Reference numbers resolve in the Sources table at the end.
@@ -28,16 +28,16 @@ _source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.
 | Shipwreck (1) | the elevated cabin, near a broken control panel | via the Keep walkway or by boat | late-game | [7] |
 | Mountain (2) | a rock in the middle of the waterfall; behind the summit statue | needs the Mountain climb | late-game | [7] |
 | The End (6) | top-floor corner by the control panel; the back of the central trash pile; inside a model building after the purple-beam puzzle; the middle floor behind panels; the bottom floor under the steps; the bottom floor by the yellow wire in the statue room | the Mountain interior only | late-game | [7] |
-| Caves (7) | the end of the lit-blue rail tunnel; right of the cavern stairs; under planks between the green and orange alcoves; roots by the swamp-shortcut tree; a rock between two lights in the music-box water; under a wagon on the town shortcut; under the seventh box | the Caves only | late-game | [7] |
+| Caves (7) | the end of the lit-blue rail tunnel; right of the cavern stairs; under planks between the green and orange alcoves; roots by the swamp-shortcut tree; a rock between two lights in the music-box water; under a wagon on the town shortcut; under the seventh box | the Caves only | story | [7] |
 
-_source: https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
+_source: https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 | Cross-check | tier | refs |
 |---|---|---|
 | Monastery has one audio log (GRYOnline: "only one audio log" in the chapel) | progression | [7][38] |
-| The Caves' seven logs match GamePressure's "7 audio logs" in that area | late-game | [7][34] |
+| The Caves' seven logs match GamePressure's "7 audio logs" in that area | story | [7][34] |
 
-_source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.pl/poradniki/the-witness/sekrety/z8157ef , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 2 languages] [translated from: Polish] for the GRYOnline row
+_source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.pl/poradniki/the-witness/sekrety/z8157ef , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 2 languages] [translated from: Polish] for the GRYOnline row
 
 ## P2 additions
 
@@ -67,7 +67,7 @@ _source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.
 | [7] | https://thewitness.fandom.com/wiki/Audio_Logs | none |
 | [10] | https://thewitness.fandom.com/wiki/Entry_Area_(Walkthrough) | none |
 | [31] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | late-game |
-| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | late-game |
+| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | story |
 | [38] | https://www.gry-online.pl/poradniki/the-witness/sekrety/z8157ef (Polish) | late-game |
 | [p2-30] | https://thewitness.fandom.com/wiki/Audio_Logs (read again at P2) | late-game |
 | [p2-35] | https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf (Polish) | story |

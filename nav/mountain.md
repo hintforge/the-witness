@@ -1,7 +1,7 @@
 # Nav -- Mountain (z-mount, z-end)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (no laser of its own)
@@ -14,9 +14,9 @@ Names: Mountain (all sources), "Gora" (GRYOnline). Rows carry a `tier`; a row ab
 
 | Edge | To | Type | Condition | tier | refs |
 |---|---|---|---|---|---|
-| E11 | from any laser area | story-gate | On foot, e.g. from the Bunker laser around the cliffs: a tree growing from the cliff face and a smaller tree across a gap, grass turning to stone steps, then snow | progression | [16] |
+| E11 | from any laser area | story-gate | On foot, e.g. from the Bunker laser around the cliffs: a tree growing from the cliff face and a smaller tree across a gap, grass turning to stone steps, then snow | late-game | [16] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+_source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 | Edge | To | Type | Condition | tier | refs |
 |---|---|---|---|---|---|
@@ -28,13 +28,13 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 2026-1
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 , https://www.gamepressure.com/thewitness/guide/z8856e , https://thewitness.fandom.com/wiki/Caves , https://www.gry-online.pl/poradniki/the-witness/wyzwanie/zd142ea 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 2 sources, 1 language] [translated from: Polish] for the GRYOnline page
 
-## Sequential gates, exterior (progression)
+## Sequential gates, exterior
 
 | # | Gate | tier | refs |
 |---|---|---|---|
-| 1 | Summit: stone arches and statues; two statues hold a box; the box's switch becomes fully visible after seven lasers | progression | [22][31][35] |
+| 1 | Summit: stone arches and statues; two statues hold a box; the box's switch becomes fully visible after seven lasers | late-game | [22][31][35] |
 
-_source: https://thewitness.fandom.com/wiki/Mountain , https://www.gamepressure.com/thewitness/guide/z8856e , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 2 languages] [translated from: Polish] for the GRYOnline page (a Russian republication of the GamePressure text repeats it and is not counted)
+_source: https://thewitness.fandom.com/wiki/Mountain , https://www.gamepressure.com/thewitness/guide/z8856e , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 3 sources, 2 languages] [translated from: Polish] for the GRYOnline page (a Russian republication of the GamePressure text repeats it and is not counted)
 
 ## Sequential gates, interior
 
@@ -61,7 +61,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 , http
 
 | Question | What the sources say | tier | refs |
 |---|---|---|---|
-| Lasers needed for the box | Seven per GRYOnline, GamePressure, the wiki, the speedrun category "7 Lasers" (a digest of the speedrun.com API, not page text) and a Steam answer; eight per TrueAchievements only. Weight: seven. | progression | [3][22][31][35][40][44] |
+| Lasers needed for the box | Seven per GRYOnline, GamePressure, the wiki, the speedrun category "7 Lasers" (a digest of the speedrun.com API, not page text) and a Steam answer; eight per TrueAchievements only. Weight: seven. | late-game | [3][22][31][35][40][44] |
 | Where the game saves | A Steam user says the game "creates a save right before the end"; another says it saves after getting into the elevator and that the doors can be opened from inside; a third found a save from far earlier on one run and the right one on a re-run. TrueAchievements and GRYOnline tell players to load the last save after the ending and arrive in the elevator. StopGame says everything solved is reset after the end and advises not entering the mountain before collecting the side puzzles, while its own commenter says you can enter the mountain and just not start a new game | story | [17][36][38][39] |
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/5 , https://thewitness.fandom.com/wiki/Mountain , https://www.gamepressure.com/thewitness/guide/z8856e , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 , https://www.speedrun.com/api/v1/games/thewitness/categories , https://steamcommunity.com/app/210970/discussions/0/458607518209693084 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Contradicted across sources -- see notes] [translated from: Polish] for the GRYOnline page and [translated from: Russian] for the StopGame page; the speedrun figure is a digest (WebFetch summarised the JSON, page text not seen)

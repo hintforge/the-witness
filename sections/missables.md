@@ -1,7 +1,7 @@
 # Sections -- Missables
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 Aggregated catalog of anything time- or order-limited, the cross-cutting summary a player consults to answer "what am I about to lose if I leave this section?" P1 found no permanently missable content: every item below can be recovered or retried, so each carries `missable: no`. Rows carry a `tier`; the table tag carries the strictest. Reference numbers resolve in the Sources table at the end.
@@ -13,7 +13,7 @@ Aggregated catalog of anything time- or order-limited, the cross-cutting summary
 | Treehouse | Boat-timing puzzles need the boat unlocked and well-timed speeds | Retry; nothing is lost | late-game | [14] |
 | Monastery | One entrance-side puzzle needs the shutters closing as you start | Redo the bonsai puzzle to retry | late-game | [13] |
 | Windmill, Town video, Keep | Windmill-blade puzzles, a Town puzzle timed by a video, and two mutually exclusive Keep symbols | Retry, or switch the solution; nothing is lost | late-game | [11][16][14] |
-| 100% panel count | Easily missed panels: the elevator panels (each elevator has separate up and down panels, so ride every elevator both ways, including the Caves elevator), a Quarry panel "around the corner on the first floor", discarded triangle tiles, the optional Orchard. P2 found no confirmed list of the last three at 520 of 523 | Revisit; they are always available | late-game | [4][49][p2-41][p2-42] |
+| 100% panel count | Easily missed panels: the elevator panels (each elevator has separate up and down panels, so ride every elevator both ways), a Quarry panel "around the corner on the first floor", discarded triangle tiles, the optional Orchard. P2 found no confirmed list of the last three at 520 of 523 | Revisit; they are always available | late-game | [4][49][p2-41][p2-42] |
 | Alternate ending | A point-of-divergence, not a loss: you are trapped in the passage until you restart or re-solve the courtyard panel | Re-solve the courtyard panel to relock the gate; the latest safe point is before walking in | story | [16][52] |
 | After the main finish | The game puts you back at the start | Load the last autosave (before the final box) to continue | story | [32][34] |
 
@@ -42,7 +42,7 @@ _source: dependencies.md DEP-013, DEP-020, DEP-021, DEP-023, DEP-024, DEP-025, D
 | [16] | https://thewitness.fandom.com/wiki/Town_Obelisk | late-game |
 | [22] | https://thewitness.fandom.com/wiki/Bunker_(Walkthrough) | none |
 | [32] | https://www.trueachievements.com/game/The-Witness/walkthrough/19 | story |
-| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | late-game |
+| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | story |
 | [49] | https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 | late-game |
 | [p2-12] | https://www.trueachievements.com/game/The-Witness/walkthrough/14 | progression |
 | [p2-41] | https://steamcommunity.com/app/210970/discussions/0/1639787494953812807 | late-game |

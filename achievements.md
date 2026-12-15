@@ -1,7 +1,7 @@
 # The Witness -- Achievements
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **stub_source:** Steam (https://steamcommunity.com/achievements/210970)
 **stub_fetched:** 2026-12-09
 **recount:** fresh Steam fetch 2026-12-09
@@ -29,7 +29,7 @@ The console release has its own separate list (table at the end of this file); i
 
 ## Mastery
 
-enemy-tier 2, puzzle-tier 2
+enemy-tier 3, puzzle-tier 3
 
 Skill-bound entries are listed here.
 
@@ -45,9 +45,9 @@ Skill-bound entries are listed here.
 - **vector-binding:** `puzzles/the_challenge.md`, `nav/architecture.md` edge E15
 - **capture-method:** browser_fetch
 - **confidence:** medium (the name is unconfirmed by Steam)
-- **enemy-tier:** 2
-- **puzzle-tier:** 2
-- **spoiler:** late-game
+- **enemy-tier:** 3
+- **puzzle-tier:** 3
+- **spoiler:** story
 - **notes:** Boundary call: mastery rather than discovery (the mechanic is announced once reached; executing it well is the achievement). A strategy claim exists in `puzzles/the_challenge.md` (practise on the island's triangle panels; players report 100+ attempts). [Confirmed: 4 sources, 2 languages] [translated from: Polish] for the GRYOnline page.
 
 ## Console-only set (reference; not part of the Steam stub count)
@@ -55,9 +55,9 @@ Skill-bound entries are listed here.
 | Achievement name | Trigger | tier | refs |
 |---|---|---|---|
 | Symmetry, Desert Ruin, Treehouses, Quarry, Marsh, Jungle, Monastery, Bunker, Town, Shady Trees, Keep | Fires when that area's laser is activated | progression | [28][35][39] |
-| Challenge, Endgame | Same triggers as the two entries above; the sources say both "can also be unlocked in the PC version" | late-game | [35][39][28] |
+| Challenge, Endgame | Same triggers as the two entries above; the sources say both "can also be unlocked in the PC version" | story | [35][39][28] |
 
-_source: https://www.gamepressure.com/thewitness/achievements-and-trophies/z6bf77 , https://www.gry-online.pl/poradniki/the-witness/trofea-i-osiagniecia/z8188fa , https://www.trueachievements.com/game/The-Witness/walkthrough/1 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 3 sources, 2 languages] [translated from: Polish] for the GRYOnline page
+_source: https://www.gamepressure.com/thewitness/achievements-and-trophies/z6bf77 , https://www.gry-online.pl/poradniki/the-witness/trofea-i-osiagniecia/z8188fa , https://www.trueachievements.com/game/The-Witness/walkthrough/1 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 3 sources, 2 languages] [translated from: Polish] for the GRYOnline page
 
 ## Genre vocabulary
 

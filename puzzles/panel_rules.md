@@ -1,7 +1,7 @@
 # Puzzle panel rules -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P1 (2026-12-09)
 
 The line-drawing rules the island teaches without text, plus documented exceptions to the apparent rules. Each row carries a `tier` value (the `spoiler:` vocabulary); the table's `_source:` line carries the strictest tier of its rows. Reference numbers resolve in the Sources table at the end of this file. Hint ladders (Lvl 1 / 2 / 3) are composed live from these facts; none are authored here.
@@ -79,11 +79,11 @@ _source: dependencies.md DEP-003 (derived from the files the row cites) 2026-12-
 | [26] | https://thewitness.fandom.com/wiki/Jungle_(Walkthrough) | none |
 | [29] | https://www.trueachievements.com/game/The-Witness/walkthrough/2 | none |
 | [31] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | late-game |
-| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | late-game |
+| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | story |
 | [37] | https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf (Polish) | none |
 | [41] | https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) | none |
 | [47] | https://speedrun.com/thewitness/guides/tso34 | none |
 | [50] | https://steamcommunity.com/app/210970/discussions/0/1520386297696345520 | late-game |
 | [51] | https://www.pcgamer.com/great-moments-in-pc-gaming-spotting-your-first-environmental-puzzle-in-the-witness | late-game |
 
-_source: https://thewitness.fandom.com/wiki/Puzzle_elements 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
+_source: https://thewitness.fandom.com/wiki/Puzzle_elements 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]

@@ -5,7 +5,7 @@ min-puzzle-tier: 2
 # Briefcases, theatre videos and discarded panels -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 Hidden optional collectibles: every row is late-game or higher. No permanent missable collectible was found; easily missed items are the elevator panels, discarded tiles and the optional Orchard in a 100% count discussion ([4][49]). Reference numbers resolve in the Sources table at the end.
@@ -15,13 +15,20 @@ _source: https://thewitness.fandom.com/wiki/Getting_started , https://steamcommu
 | Fact | tier | refs |
 |---|---|---|
 | Briefcases and theatre videos: 6 vault doors and 6 videos on the wiki; GRYOnline counts 7 stashes, six with film codes and a seventh unlocking the underground cinema | late-game | [8][37] |
-| Located by area: vault 1 Entry Area (carved into the hill by the path just after the main gate; the door has black-and-white square and dot rules); vault 2 Desert Ruins (a small beach by stone stairs past the ruins; a tetris and negative-block door puzzle); vault 3 Monastery (behind the zen garden, a door seen through a root system); vault 4 Caves, the "Challenge Vault" (needs the Challenge); vault 5 Shipwreck (below deck at the stern cabin, reached by the Keep route); vault 6 Mountain (at the end of a white stairwell on the climb) | late-game | [8][10] |
+| Located by area: vault 1 Entry Area (carved into the hill by the path just after the main gate; the door has black-and-white square and dot rules); vault 2 Desert Ruins (a small beach by stone stairs past the ruins; a tetris and negative-block door puzzle); vault 3 Monastery (behind the zen garden, a door seen through a root system); vault 4 (location in a separate row); vault 5 Shipwreck (below deck at the stern cabin, reached by the Keep route); vault 6 Mountain (at the end of a white stairwell on the climb) | late-game | [8][10] |
 | The six videos are unlocked by the briefcase diagrams, each solved on a matching puzzle in the underground theatre; the Windmill's door must be unlocked and the windmill powered (by drawing a path to the right) | late-game | [8][11][37] |
 | Wikipedia names clips from "Connections" (James Burke) and the ending of "Nostalghia"; speedrunners call a video-timed Town puzzle the "Eclipse" | late-game | [41] |
-| Discarded triangle panels: scattered orange-leaf triangle puzzles, 14 per the wiki's Lake page (P2) against "a few dozen" arrow puzzles per GRYOnline, which counts more unless it includes the Challenge and pillar triangle panels. The Lake near the windmill marks found ones with leaf shapes. They are practice for the Challenge's triangle panels | late-game | [37][49][p2-23][p2-35] |
+| Discarded triangle panels: scattered orange-leaf triangle puzzles, 14 per the wiki's Lake page (P2) against "a few dozen" arrow puzzles per GRYOnline, which counts more unless it includes other triangle panels. The Lake near the windmill marks found ones with leaf shapes | late-game | [37][49][p2-23][p2-35] |
 | The Lake near the windmill is an island-shaped map: clams mark video codes, orange leaf shapes the discarded triangle panels, fountains the black monoliths | late-game | [37][49] |
 
 _source: https://thewitness.fandom.com/wiki/Briefcases , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 , https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 2 sources, 2 languages] [translated from: Polish] for the GRYOnline figures; the first row is also [Contradicted across sources -- see notes]; the discarded-panel row is [Contradicted across sources -- see notes] (14 against a few dozen); the clip-title row is [Single source -- verify · class:editorial-en]
+
+| Fact | tier | refs |
+|---|---|---|
+| Vault 4 is in the Caves, the "Challenge Vault" (needs the Challenge) | story | [8][10] |
+| The other triangle panels GRYOnline's larger count may include are the Challenge and pillar triangle panels; the discarded panels are practice for the Challenge's triangle panels | story | [37][49][p2-23][p2-35] |
+
+_source: https://thewitness.fandom.com/wiki/Briefcases , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 2 sources, 2 languages] [translated from: Polish] for the GRYOnline figures; the triangle-panel row is [Contradicted across sources -- see notes] (14 against a few dozen)
 
 | Fact | tier | refs |
 |---|---|---|
@@ -33,7 +40,7 @@ _source: https://thewitness.fandom.com/wiki/Briefcases , https://thewitness.fand
 
 | Category | Expected total | Located in pages read | Gap | tier | refs |
 |---|---|---|---|---|---|
-| Briefcase vaults | 7 (GRYOnline: six video codes plus one); the wiki Lake page says 6 | the Entry hill, the Shipwreck (stern stairs), the Mountain (side stairs) and the Challenge reward: 4 of 7 [location inventory incomplete]. Each vault door has its own panel | 3 | late-game | [p2-35][p2-19][p2-26][p2-22][p2-29] |
+| Briefcase vaults | 7 (GRYOnline: six video codes plus one); the wiki Lake page says 6 | the Entry hill, the Shipwreck (stern stairs), the Mountain (side stairs) and vault 4: 4 of 7 [location inventory incomplete]. Each vault door has its own panel | 3 | late-game | [p2-35][p2-19][p2-26][p2-22][p2-29] |
 | Videos | 6 | Six tiles at the Windmill; the videos are not individually mapped. Video 4 comes from the Challenge. Each needs the vault codes written down | per-video locations | story | [p2-23][p2-24][p2-35] |
 | Discarded triangle panels | 14 (wiki Lake page) | 7 of 14: the Entry cliffside hidden room; the tower tree behind the Entry side gate; the Glass Factory roof; the Windmill hexagon corridor; the Mountain waterfall; the Mountain elevator; the Shipwreck's largest hole | 7 | late-game | [p2-23][p2-19][p2-20][p2-22][p2-24][p2-26][p2-33] |
 

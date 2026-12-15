@@ -1,7 +1,7 @@
 # The Witness -- Architecture
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning -- lookahead warnings (Rule 2), backtrack queries (Rule 3), reachability checks (Rule 4), locks-and-keys notifications (Rule 5). Per-zone gate lists live in `nav/<zone>.md` (created at P2, indexed in `nav/index.md`) and reference this file's graph by edge ID. Drift between this file and per-zone files is a bug; run a consistency pass after each ingestion.
@@ -61,13 +61,13 @@ _source: https://store.steampowered.com/app/210970/The_Witness/ , https://www.gr
 | z-entry-side | Entry Area cliffside gate area | no | late-game | [10] |
 | z-mount | Mountain exterior (summit, statues, box, three latches) | no | late-game | [31][6] |
 | z-end | The End: the Mountain interior (top, middle and ground floors, final area) | no | late-game | [6] |
-| z-caves | Caves (cavern, Challenge, music box, shortcuts) | no | late-game | [5] |
+| z-caves | Caves (cavern, Challenge, music box, shortcuts) | no | story | [5] |
 | z-wind | Windmill and the underground theatre | no | late-game | [8][11] |
 | z-ship | Shipwreck | no | late-game | [8][14] |
 | z-orch | Orchard (optional) | no | late-game | [3][16] |
 | z-lake | Lake, River, Peninsula and The Bay (wiki "other areas"; P2 gave the boundaries of the first three in `nav/lake_group.md`; The Bay stays unread, [location inventory incomplete]) | no | late-game | [3][37] |
 
-_source: https://thewitness.fandom.com/wiki/Areas , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://www.gamepressure.com/thewitness/game-guide/z28e05 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Single source -- verify · class:community-wiki]
+_source: https://thewitness.fandom.com/wiki/Areas , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://www.gamepressure.com/thewitness/game-guide/z28e05 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 **Edges:**
 
@@ -87,8 +87,8 @@ _source: https://thewitness.fandom.com/wiki/Areas , https://www.gry-online.pl/po
 | E12 | z-town (reflector) | z-desert laser to z-mount | conditional | forward | Rotate the Town's reflecting panel so the Desert laser reaches the Mountain | none | | late-game | [31][16] |
 | E13 | z-mount (summit box) | z-end | story-gate | forward | Solve the box switch, then the floor puzzle with three starting points and three latches, each drawn from a fixed viewing angle; the stairs open | none | | late-game | [31][6][34] |
 | E14 | z-end (first rooms) | z-end (final area) | story-gate | forward | Light-bridge rooms, elevator, ground-floor room puzzle, timed-door puzzles, then eight pillars | none | | late-game | [6][32][34] |
-| E15 | z-mount (underside of the summit box) | z-caves | story-gate | forward | All 11 lasers must point at the Mountain; a second line exit on the underside of the box lights a cable to a screen before the end area and opens a timed door. Whether the main finish must come first is disputed (wiki: yes; TrueAchievements: either). P2 weight: not required, a save from before the final elevator is enough (TrueAchievements, GRYOnline, the speedrun "All Lasers" rules digest and a Steam reader); the wiki says the reverse and no first-hand source settles it. In P2's reading the exit is the second branch of the fork at the statue (E45) | none | | late-game | [5][31][34][p2-16][p2-17][p2-29][p2-36][p2-40][p2-44] |
-| E16 | z-caves | z-swamp, z-town, z-desert, z-wind | one-way | both | Cavern elevator shortcut to the swamp; passage above the theatre; left shortcut to the Town (a puzzle); right shortcut to the windmill and the desert ruins. P2 adds a door in the wall of the mining building (the Quarry) and a hidden path down the side of the river area (E43, E44); every one opens only from inside | none | | late-game | [5][7][p2-29] |
+| E15 | z-mount (underside of the summit box) | z-caves | story-gate | forward | All 11 lasers must point at the Mountain; a second line exit on the underside of the box lights a cable to a screen before the end area and opens a timed door. Whether the main finish must come first is disputed (wiki: yes; TrueAchievements: either). P2 weight: not required, a save from before the final elevator is enough (TrueAchievements, GRYOnline, the speedrun "All Lasers" rules digest and a Steam reader); the wiki says the reverse and no first-hand source settles it. In P2's reading the exit is the second branch of the fork at the statue (E45) | none | | story | [5][31][34][p2-16][p2-17][p2-29][p2-36][p2-40][p2-44] |
+| E16 | z-caves | z-swamp, z-town, z-desert, z-wind | one-way | both | Cavern elevator shortcut to the swamp; passage above the theatre; left shortcut to the Town (a puzzle); right shortcut to the windmill and the desert ruins. P2 adds a door in the wall of the mining building (the Quarry) and a hidden path down the side of the river area (E43, E44); every one opens only from inside | none | | story | [5][7][p2-29] |
 | E17 | z-wind | theatre videos 1 to 6 | optional | forward | Door unlocked and the Windmill powered; briefcase diagrams unlock the matching video puzzle | none | | late-game | [8][11][37] |
 | E18 | z-end (final area) | the ending | story-gate | forward | Activate the box that rises from the water | none; the game then places the player back at the start, so reload the last autosave to continue | | story | [6][32][34] |
 | E19 | z-entry (courtyard gate) | alternate passage | conditional | forward | Line the sun up with the end of the white pole above the gate and "solve" the sun | point-of-divergence: you are trapped in the passage until you restart; re-solving the courtyard panel relocks the gate | | story | [10][9][16][52] |
@@ -180,9 +180,9 @@ _source: https://thewitness.fandom.com/wiki/Glass_Factory_(Walkthrough) , https:
 | zone-id | Canonical (console name) | Wiki name | Notes | tier | refs |
 |---|---|---|---|---|---|
 | z-mount | Endgame (achievement name) | Mountain ("The End" is its interior) | GamePressure "Mountain", GRYOnline "Gora" | late-game | [6][33][37][46] |
-| z-caves | Challenge (achievement name) | Caves (Challenge) | GamePressure chapter "Challenge", GRYOnline "Wyzwanie" | late-game | [5][34][46] |
+| z-caves | Challenge (achievement name) | Caves (Challenge) | GamePressure chapter "Challenge", GRYOnline "Wyzwanie" | story | [5][34][46] |
 
-_source: https://thewitness.fandom.com/wiki/Mountain_(Walkthrough) , https://thewitness.fandom.com/wiki/Caves_(Walkthrough) , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 3 sources, 2 languages] [translated from: Polish] for the GRYOnline names
+_source: https://thewitness.fandom.com/wiki/Mountain_(Walkthrough) , https://thewitness.fandom.com/wiki/Caves_(Walkthrough) , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 3 sources, 2 languages] [translated from: Polish] for the GRYOnline names
 
 Laser order (all sources agree it is free; they differ on whether a recommended order matters). TrueAchievements gives the clockwise order met from the Entry exit as Symmetry, Desert, Quarry, Shady Trees, Keep, Treehouse, Marsh, Bunker, Jungle, Monastery, Town, and a "learning order" of Symmetry, Desert, Shady Trees, Marsh, Treehouse, Keep, Bunker, Jungle, Monastery, Quarry, Town, with an early short dip into the Quarry to get the boat. GRYOnline says the activation order is completely free. GamesBeat and GamesRadar list areas in yet different page orders; none is a rule.
 
@@ -200,12 +200,12 @@ _source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.
 |---|---|---|---|---|---|---|---|
 | Optional panels: Symmetry Island Part 1 panels, the Swamp red tiles at the doorway, the Town darkroom, orange container tiles | none | permanent | z-symm, z-swamp, z-town, z-shady | any | easily missed only for a 100% count | progression | [4][49][17][21][27] |
 | Discarded triangle panels (the wiki Lake page counts 14; GRYOnline says "a few dozen" arrow puzzles; unresolved, see `items/briefcases_and_videos.md`) | scattered around the island; practice for later panels | permanent | island-wide | any | always-available | late-game | [37][49][4] |
-| Optional puzzles: the Orchard, Caves cavern puzzles, elevator panels (ride every elevator both up and down) | various | permanent | z-orch, z-caves, elevators | any | easily missed for a 100% count | late-game | [4][49][5] |
-| Environmental puzzles (135) and six obelisks; see `puzzles/environmental_puzzles.md` | Find the first one; each solved one lights its obelisk | permanent; a few have timing windows or need a boat, the Desert laser redirect, a theatre video or the Challenge tunnel | island-wide | any time after seeing an area | always-available; some need other unlocks | late-game | [1][4][37] |
-| Briefcases and the six theatre videos; see `items/briefcases_and_videos.md` | Vault door puzzles; the Windmill must be powered | permanent | z-entry, z-desert, z-monast, z-ship, z-mount, z-caves | any; vault 4 only after the Challenge | always-available except vault 4 (late) | late-game | [8][37] |
-| The Challenge (the hidden Steam achievement, per secondary sources); see `puzzles/the_challenge.md` | All 11 lasers on the Mountain, the Mountain entry, the Caves puzzle chain | repeatable | z-caves | after the main game | repeatable by reloading the last autosave | late-game | [5][31][34][39][50] |
+| Optional puzzles: the Orchard, elevator panels (ride every elevator both up and down) | various | permanent | z-orch, elevators | any | easily missed for a 100% count | late-game | [4][49][5] |
+| Environmental puzzles (135) and six obelisks; see `puzzles/environmental_puzzles.md` | Find the first one; each solved one lights its obelisk | permanent; a few have timing windows or need a boat, the Desert laser redirect or a theatre video | island-wide | any time after seeing an area | always-available; some need other unlocks | late-game | [1][4][37] |
+| Briefcases and the six theatre videos; see `items/briefcases_and_videos.md` | Vault door puzzles; the Windmill must be powered | permanent | z-entry, z-desert, z-monast, z-ship, z-mount | any; vault 4 opens late | always-available except vault 4 (late) | late-game | [8][37] |
+| The Challenge (the hidden Steam achievement, per secondary sources); see `puzzles/the_challenge.md` | All 11 lasers on the Mountain, the Mountain entry, the Caves puzzle chain | repeatable | z-caves | after the main game | repeatable by reloading the last autosave | story | [5][31][34][39][50] |
 
-_source: https://thewitness.fandom.com/wiki/Getting_started , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 2 sources, 1 language] [translated from: Polish] for GRYOnline figures; [Contradicted across sources -- see notes] for the discarded-triangle count (14 against "a few dozen"; wiki Lake page [p2-23] and GRYOnline [p2-35])
+_source: https://thewitness.fandom.com/wiki/Getting_started , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 2 sources, 1 language] [translated from: Polish] for GRYOnline figures; [Contradicted across sources -- see notes] for the discarded-triangle count (14 against "a few dozen"; wiki Lake page [p2-23] and GRYOnline [p2-35])
 
 | Name | Unlock condition | Access window | Parent zone | Recommended point | Failure mode | tier | refs |
 |---|---|---|---|---|---|---|---|
@@ -363,7 +363,7 @@ _source: https://thewitness.fandom.com/wiki/Entry_Area , https://thewitness.fand
 | # | Lock location | Key required | Key source | Visible before key? | Notes | tier | refs |
 |---|---|---|---|---|---|---|---|
 | 9 | Boat (all docks) | The boat panel (outline of a boat) at a pier or boathouse: the first unlock site is disputed (edge E8) | z-quarry, z-glass, the Jungle pier, the Town docks | the summon panel is visible | key: first-use site unresolved | none | [p2-10][p2-33][p2-35][p2-38] |
-| 17 | z-mount: the end box | At least seven lasers lit (TrueAchievements: eight) | all laser areas | yes (the box is visible; its switch is "fully visible" after seven lasers) | | progression | [p2-3][p2-22][p2-31][p2-35][p2-44] |
+| 17 | z-mount: the end box | At least seven lasers lit (TrueAchievements: eight) | all laser areas | yes (the box is visible; its switch is "fully visible" after seven lasers) | | late-game | [p2-3][p2-22][p2-31][p2-35][p2-44] |
 | 17b | z-mount: the floor panel after the box | Three further locks on the floor panel | z-mount | yes | | late-game | [p2-3][p2-22][p2-31][p2-35][p2-44] |
 | 28 | z-end: the seventh box and the sixth video code room | key: unknown | z-caves | no | GRYOnline and the wiki disagree on what the seventh vault holds | story | [p2-29][p2-35] |
 | 19 | z-end: the seated statue's triangle panel | The underside exit done (row 18) | z-mount | no (unlit otherwise) | | story | [p2-18] |
@@ -389,7 +389,7 @@ _source: dependencies.md DEP-001 (derived from the files the row cites) 2026-12-
 | [2] | https://thewitness.fandom.com/wiki/Puzzle_elements | none |
 | [3] | https://thewitness.fandom.com/wiki/Areas | none |
 | [4] | https://thewitness.fandom.com/wiki/Getting_started | none |
-| [5] | https://thewitness.fandom.com/wiki/Caves_(Walkthrough) | late-game |
+| [5] | https://thewitness.fandom.com/wiki/Caves_(Walkthrough) | story |
 | [6] | https://thewitness.fandom.com/wiki/Mountain_(Walkthrough) | late-game |
 | [7] | https://thewitness.fandom.com/wiki/Audio_Logs | none |
 | [8] | https://thewitness.fandom.com/wiki/Briefcases | late-game |
@@ -413,7 +413,7 @@ _source: dependencies.md DEP-001 (derived from the files the row cites) 2026-12-
 | [31] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | late-game |
 | [32] | https://www.trueachievements.com/game/The-Witness/walkthrough/19 | story |
 | [33] | https://www.gamepressure.com/thewitness/game-guide/z28e05 | none |
-| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | late-game |
+| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | story |
 | [37] | https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf (Polish) | none |
 | [39] | https://www.gry-online.pl/poradniki/the-witness/trofea-i-osiagniecia/z8188fa (Polish) | late-game |
 | [41] | https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) | none |

@@ -5,7 +5,7 @@ min-puzzle-tier: 2
 # The Mountain and its interior -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 The summit and the interior ("The End") the eleven lasers point toward. Every row is late-game or higher. P2 recovered the door, wire and lift chain between the summit box and the final area at gate level (see `nav/mountain.md`); the autosave points inside were not found. Reference numbers resolve in the Sources table at the end.
@@ -42,11 +42,11 @@ _source: dependencies.md DEP-008, DEP-021 (derived from the files each row cites
 | [30] | https://www.trueachievements.com/game/The-Witness/walkthrough/5 | late-game |
 | [31] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | late-game |
 | [32] | https://www.trueachievements.com/game/The-Witness/walkthrough/19 | story |
-| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | late-game |
+| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | story |
 | [37] | https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf (Polish) | late-game |
 | [48] | https://speedrun.com/sv-SE/thewitness/guides/udpsx | late-game |
 | [p2-22] | https://thewitness.fandom.com/wiki/Mountain | late-game |
 | [p2-31] | https://www.gamepressure.com/thewitness/guide/z8856e | late-game |
 | [p2-40] | https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 | late-game |
 
-_source: https://thewitness.fandom.com/wiki/Mountain_(Walkthrough) 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
+_source: https://thewitness.fandom.com/wiki/Mountain_(Walkthrough) 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]

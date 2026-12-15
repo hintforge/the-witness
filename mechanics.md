@@ -1,7 +1,7 @@
 # The Witness -- Mechanics Reference
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-15
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 Core game-system rules for The Witness. The game has no combat, inventory or crafting. Its systems are the puzzle interface and the island's progression structure. Rows carry a `tier`; the table's `_source:` line carries the strictest. Reference numbers resolve in the Sources table at the end.
@@ -27,7 +27,8 @@ _source: https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) , https://w
 | Where to look | tier | refs |
 |---|---|---|
 | `puzzles/environmental_puzzles.md` | late-game | [1][4] |
-| `puzzles/the_challenge.md` and `items/briefcases_and_videos.md` | late-game | [5][8] |
+| `items/briefcases_and_videos.md` | late-game | [8] |
+| `puzzles/the_challenge.md` | story | [5] |
 | `sections/endings.md` | story | [10][52] |
 
 _source: https://thewitness.fandom.com/wiki/Getting_started , https://thewitness.fandom.com/wiki/Environmental_Puzzles , https://thewitness.fandom.com/wiki/Caves_(Walkthrough) , https://thewitness.fandom.com/wiki/Briefcases 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]
@@ -55,13 +56,13 @@ _source: dependencies.md DEP-008, DEP-021, DEP-024 (derived from the files each 
 |---|---|---|
 | [1] | https://thewitness.fandom.com/wiki/Environmental_Puzzles | late-game |
 | [4] | https://thewitness.fandom.com/wiki/Getting_started | none |
-| [5] | https://thewitness.fandom.com/wiki/Caves_(Walkthrough) | late-game |
+| [5] | https://thewitness.fandom.com/wiki/Caves_(Walkthrough) | story |
 | [8] | https://thewitness.fandom.com/wiki/Briefcases | late-game |
 | [10] | https://thewitness.fandom.com/wiki/Entry_Area_(Walkthrough) | story |
 | [30] | https://www.trueachievements.com/game/The-Witness/walkthrough/5 | none |
 | [31] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | late-game |
 | [32] | https://www.trueachievements.com/game/The-Witness/walkthrough/19 | story |
-| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | late-game |
+| [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | story |
 | [37] | https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf (Polish) | none |
 | [41] | https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) | none |
 | [48] | https://speedrun.com/sv-SE/thewitness/guides/udpsx | none |
