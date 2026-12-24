@@ -3,7 +3,7 @@
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-15
 
-Item index. The Witness has no weapons, ammo, consumables, crafting, abilities, upgrades, support items or builds (checked at Stage 0 and not contradicted by P1: every page read is puzzle-only). Its collectible is the audio logs. Rows carry a `tier`; a row above the player's puzzle tier is not shown.
+Item index. The Witness has no weapons, ammo, consumables, crafting, abilities, upgrades, support items or builds (checked at Stage 0 and not contradicted: every page read is puzzle-only). Its collectible is the audio logs. Rows carry a `tier`; a row above the player's puzzle tier is not shown.
 
 Note: `audio_logs.md` is the home for audio-log counts and containers by area; the `nav/` zone files repeat a log only where it matters for the route, so the two overlap on purpose. The files in this folder stay separate.
 

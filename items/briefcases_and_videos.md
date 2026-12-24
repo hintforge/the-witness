@@ -18,7 +18,7 @@ _source: https://thewitness.fandom.com/wiki/Getting_started , https://steamcommu
 | Located by area: vault 1 Entry Area (carved into the hill by the path just after the main gate; the door has black-and-white square and dot rules); vault 2 Desert Ruins (a small beach by stone stairs past the ruins; a tetris and negative-block door puzzle); vault 3 Monastery (behind the zen garden, a door seen through a root system); vault 4 (location in a separate row); vault 5 Shipwreck (below deck at the stern cabin, reached by the Keep route); vault 6 Mountain (at the end of a white stairwell on the climb) | late-game | [8][10] |
 | The six videos are unlocked by the briefcase diagrams, each solved on a matching puzzle in the underground theatre; the Windmill's door must be unlocked and the windmill powered (by drawing a path to the right) | late-game | [8][11][37] |
 | Wikipedia names clips from "Connections" (James Burke) and the ending of "Nostalghia"; speedrunners call a video-timed Town puzzle the "Eclipse" | late-game | [41] |
-| Discarded triangle panels: scattered orange-leaf triangle puzzles, 14 per the wiki's Lake page (P2) against "a few dozen" arrow puzzles per GRYOnline, which counts more unless it includes other triangle panels. The Lake near the windmill marks found ones with leaf shapes | late-game | [37][49][p2-23][p2-35] |
+| Discarded triangle panels: scattered orange-leaf triangle puzzles, 14 per the wiki's Lake page against "a few dozen" arrow puzzles per GRYOnline, which counts more unless it includes other triangle panels. The Lake near the windmill marks found ones with leaf shapes | late-game | [37][49][p2-23][p2-35] |
 | The Lake near the windmill is an island-shaped map: clams mark video codes, orange leaf shapes the discarded triangle panels, fountains the black monoliths | late-game | [37][49] |
 
 _source: https://thewitness.fandom.com/wiki/Briefcases , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 , https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 2 sources, 2 languages] [translated from: Polish] for the GRYOnline figures; the first row is also [Contradicted across sources -- see notes]; the discarded-panel row is [Contradicted across sources -- see notes] (14 against a few dozen); the clip-title row is [Single source -- verify · class:editorial-en]
@@ -36,7 +36,7 @@ _source: https://thewitness.fandom.com/wiki/Briefcases , https://www.gry-online.
 
 _source: https://thewitness.fandom.com/wiki/Briefcases , https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Contradicted across sources -- see notes] [translated from: Polish] for the GRYOnline claim
 
-## P2 totals, located counts and gaps
+## Totals, located counts and gaps
 
 | Category | Expected total | Located in pages read | Gap | tier | refs |
 |---|---|---|---|---|---|

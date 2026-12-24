@@ -39,7 +39,7 @@ _source: https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-09 · capture: br
 
 _source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.pl/poradniki/the-witness/sekrety/z8157ef , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 2 languages] [translated from: Polish] for the GRYOnline row
 
-## P2 additions
+## More details
 
 | Fact | tier | refs |
 |---|---|---|
@@ -69,7 +69,7 @@ _source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.
 | [31] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | late-game |
 | [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | story |
 | [38] | https://www.gry-online.pl/poradniki/the-witness/sekrety/z8157ef (Polish) | late-game |
-| [p2-30] | https://thewitness.fandom.com/wiki/Audio_Logs (read again at P2) | late-game |
+| [p2-30] | https://thewitness.fandom.com/wiki/Audio_Logs | late-game |
 | [p2-35] | https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf (Polish) | story |
 | [p2-36] | https://www.gry-online.pl/poradniki/the-witness/wyzwanie/zd142ea (Polish) | story |
 | [p2-47] | https://www.gry-online.pl/poradniki/the-witness/gora-sekrety/z614449 (Polish; search summary only, not read) | story |

@@ -6,7 +6,7 @@
 
 The persona reads this file when CHECKPOINT.md's `player_position.confidence < high`. It tells the persona how to ask the player where they are, and how to map their answer to a `current_zone` in `architecture.md`.
 
-The Witness is a `hybrid` localization class (settled at P1): there is no standard map screen, two in-world map surrogates exist (below), and everything else is navigated by landmark. Rows carry a `tier`; a row above the player's puzzle tier is not shown, and a prompt is asked only at a tier the player's dials cover. Reference numbers resolve in the Sources table at the end.
+The Witness is a `hybrid` localization class (settled): there is no standard map screen, two in-world map surrogates exist (below), and everything else is navigated by landmark. Rows carry a `tier`; a row above the player's puzzle tier is not shown, and a prompt is asked only at a tier the player's dials cover. Reference numbers resolve in the Sources table at the end.
 
 ## The two in-world map surrogates
 

@@ -8,7 +8,7 @@
 **Linear?:** yes
 **Chapter:** none (open world)
 
-The building on a cliffy beach next to Symmetry Island. Names: Glass Factory (wiki), "boathouse" (TrueAchievements), "Waterside workshop" (GamePressure), "Warsztat na nabrzezu" (GRYOnline contents list), "Дом на воде" (StopGame). It is a different place from the Symmetry Island laser area: "Rock" is the Symmetry Island chapter and "Waterside workshop" is this factory (settled at P2, see `architecture.md`). Rows carry a `tier`; reference numbers resolve in the Sources table at the end.
+The building on a cliffy beach next to Symmetry Island. Names: Glass Factory (wiki), "boathouse" (TrueAchievements), "Waterside workshop" (GamePressure), "Warsztat na nabrzezu" (GRYOnline contents list), "Дом на воде" (StopGame). It is a different place from the Symmetry Island laser area: "Rock" is the Symmetry Island chapter and "Waterside workshop" is this factory (settled, see `architecture.md`). Rows carry a `tier`; reference numbers resolve in the Sources table at the end.
 
 ## Entry and outgoing edges
 

@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-09
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
-Keybindings, control remaps (PC keyboard and mouse, controller) and accessibility rebinds. Default key and button names were NOT recovered at P1: the guides' control tables lost their key glyphs in text extraction ([Hypothesis -- unverified] for any specific default key). P2 re-read both pages and the glyphs were lost again (GamePressure's Icon column and PCGamingWiki's input table came through as blank cells), so the key and button names stay a gap. Reference numbers resolve in the Sources table at the end.
+Keybindings, control remaps (PC keyboard and mouse, controller) and accessibility rebinds. Default key and button names were NOT recovered: the guides' control tables lost their key glyphs in text extraction ([Hypothesis -- unverified] for any specific default key). P2 re-read both pages and the glyphs were lost again (GamePressure's Icon column and PCGamingWiki's input table came through as blank cells), so the key and button names stay a gap. Reference numbers resolve in the Sources table at the end.
 
 | Fact | tier | refs |
 |---|---|---|

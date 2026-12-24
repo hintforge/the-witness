@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-15
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
-Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning -- lookahead warnings (Rule 2), backtrack queries (Rule 3), reachability checks (Rule 4), locks-and-keys notifications (Rule 5). Per-zone gate lists live in `nav/<zone>.md` (created at P2, indexed in `nav/index.md`) and reference this file's graph by edge ID. Drift between this file and per-zone files is a bug; run a consistency pass after each ingestion.
+Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning -- lookahead warnings (Rule 2), backtrack queries (Rule 3), reachability checks (Rule 4), locks-and-keys notifications (Rule 5). Per-zone gate lists live in `nav/<zone>.md` (created, indexed in `nav/index.md`) and reference this file's graph by edge ID. Drift between this file and per-zone files is a bug; run a consistency pass after each ingestion.
 
 Every table row carries its own `tier` value (the `spoiler:` vocabulary); the table's `_source:` line carries the strictest tier in the table. Reference numbers in the `refs` column resolve in the Sources table at the end of this file.
 
@@ -32,8 +32,8 @@ _source: https://steamdb.info/app/210970/ , https://store.steampowered.com/app/2
 
 ## Zone Graph
 
-**Game-type label:** open-world-explorative-only (Stage 0 prior confirmed by P1, 2026-12-09)
-**Localization-mechanism class:** hybrid (P1 corrects the Stage 0 prior "landmark": there is no standard map screen, but the boat's control panel carries a simple island map, and navigation is otherwise by landmark names; see `nav/localization.md`, filled at P2)
+**Game-type label:** open-world-explorative-only (Stage 0 prior confirmed, 2026-12-09)
+**Localization-mechanism class:** hybrid (P1 corrects the Stage 0 prior "landmark": there is no standard map screen, but the boat's control panel carries a simple island map, and navigation is otherwise by landmark names; see `nav/localization.md`, filled)
 **Entry node:** z-start, then z-entry
 **Hub nodes:** none (every area opens off the island and can be done in any order once the first courtyard gate is open)
 **Source-language set:** English (developer Thekla, Inc.); Polish read at P1 (gry-online.pl); Russian pages found but not read; Japanese not tried.

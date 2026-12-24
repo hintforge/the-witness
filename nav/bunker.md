@@ -35,7 +35,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/14 2026-1
 
 | Fact | tier | refs |
 |---|---|---|
-| TrueAchievements: the cable that would take you to the green room (floor 5) is broken and the elevator will not move there. The wiki walkthrough read at P1 (`puzzles/bunker.md`) says the fourth wire is broken and the fifth skips it. The floor numbering and the wire numbering may differ; neither source is first-hand. Logged in `limitations.md` | progression | [12] |
+| TrueAchievements: the cable that would take you to the green room (floor 5) is broken and the elevator will not move there. The wiki walkthrough (`puzzles/bunker.md`) says the fourth wire is broken and the fifth skips it. The floor numbering and the wire numbering may differ; neither source is first-hand. Logged in `limitations.md` | progression | [12] |
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/14 , https://thewitness.fandom.com/wiki/Bunker_(Walkthrough) 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
 

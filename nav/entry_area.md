@@ -32,7 +32,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https
 
 | Edge | To | Type | Condition | tier | refs |
 |---|---|---|---|---|---|
-| E5 | z-desert | hub-spoke | Walk (declared at P1; the P2 sources add nothing) | none | [19] |
+| E5 | z-desert | hub-spoke | Walk (declared; the P2 sources add nothing) | none | [19] |
 | E9 | z-entry-side (the cliffside gate area) | conditional | After the laser gate is open, choose the top exit of the two-exit courtyard panel (gate 6) | late-game | [2][19] |
 | E20 | z-orch | optional | Path from the entry area | late-game | [4][25] |
 | E23 | z-wind | optional | Across the open island | late-game | [24] |
