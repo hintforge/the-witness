@@ -5,7 +5,7 @@ min-puzzle-tier: 2
 # Nav -- Shipwreck (z-ship)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (2026-12-09)
 
 **Type:** optional zone (no laser, per a search summary of a Russian page that was not fetched)
@@ -18,9 +18,9 @@ A wrecked ship behind the Keep. Every row here is late-game or higher because th
 
 | Edge | To | Type | Condition | tier | refs |
 |---|---|---|---|---|---|
-| E10 | from z-keep | optional | From the back of the Keep, past the floor mazes toward a tower, through a doorway to a hole in the wall and a metal walkway. No door panel is named for the doorway [unlock-chain incomplete]. Also reachable by boat | late-game | [26] |
+| E10 | from z-keep | optional | Solve the first floor puzzle of the Keep (the yellow one); the area behind it has a doorway to a hole in the wall and a metal walkway to the wreck. The doorway has no panel of its own. Also reachable by boat | late-game | [26][d1][d2] |
 
-_source: https://thewitness.fandom.com/wiki/Shipwreck 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Single source -- verify · class:community-wiki]
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit , https://thewitness.fandom.com/wiki/Shipwreck 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 3 sources, 1 language]
 
 ## What is on board
 
@@ -43,5 +43,7 @@ _source: dependencies.md DEP-018 (derived from the files the row cites) 2026-12-
 |---|---|---|
 | [26] | https://thewitness.fandom.com/wiki/Shipwreck | late-game |
 | [30] | https://thewitness.fandom.com/wiki/Audio_Logs | late-game |
+| [d1] | https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt (every panel and door of the unmodified game, from a community randomizer) | late-game |
+| [d2] | https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit (speedrunners' route document, version 6) | late-game |
 
 _source: https://thewitness.fandom.com/wiki/Shipwreck 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Single source -- verify · class:community-wiki]

@@ -1,7 +1,7 @@
 # Nav -- Underground start and Entry Area (z-start, z-entry)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (the tutorial start; every laser area opens once its gate is passed)
@@ -60,35 +60,34 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://thewitness.fandom.com/wiki/Entry_Area , https://www.gamepressure.com/thewitness/walkthrough-the-fort-in/z6845e 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 3 sources, 1 language]
 
-The courtyard chain is three latch panels in the three corner towers, a two-exit panel, then the gate panel. No source names the panels; positions are given only as "corner tower" ([unlock-chain incomplete]).
+The courtyard chain is three latch panels in the three corner towers, a two-exit panel, then the gate panel. The game shows no names; speedrunners call the three-panel latch Front Center, Center Left and Front Left, the two-start panel Back Right and the two-exit panel Back Left (seen from where you come out of the tunnel).
 
 ## Further routes
 
 | # | Branch | tier | refs |
 |---|---|---|---|
-| 8 | Cliffside hidden door behind the fort (needs gate 7 done first), opened by choosing the top exit of the two-exit courtyard panel so the top wire lights. Route: leave the courtyard, go down the path, pass the bunker door, go up the hill past the crumbling wall toward the cliff, and find the wire hanging from a window to a newly opened door. Inside: two panels (one per door), a discarded triangle panel and an audio log | late-game | [2][19] |
+| 8 | Door behind the fort (needs gate 7 done first), opened by choosing the top exit of the two-exit courtyard panel so the top wire lights. Route: leave the courtyard, go down the path, pass the bunker door, go up the hill past the crumbling wall toward the cliff; the locked wooden gate there is now open, and the trail round the walls leads to a door with its own panel, a wire hanging from a window above it. Inside, by a broken wall and a tree: an audio log, a discarded triangle panel and a second panel whose door leads back out | late-game | [2][19][30][d1][d2] |
 | 10a | Hill vault door right after the courtyard gate, beside the path: a panel of black-and-white squares and small hexagon dots | late-game | [19][38] |
 | 10b | The vault holds a briefcase (blueprints) | story | [19][38] |
 | 11 | The white shed (green panels) and the row of blue panels further down the path (one panel of the row starts active). These are the "T1" practice panels; TrueAchievements counts 9 blue and 5 green, StopGame the same | none | [4][19][38] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://www.trueachievements.com/game/The-Witness/walkthrough/6 , https://thewitness.fandom.com/wiki/Entry_Area , https://stopgame.ru/show/81230/the_witness_prohozhdenie 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 2 sources, 1 language] [translated from: Russian] for the StopGame page (row 8 has two English sources; rows 10 and 11 have a second language)
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit , https://thewitness.fandom.com/wiki/Audio_Logs , https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://www.trueachievements.com/game/The-Witness/walkthrough/6 , https://thewitness.fandom.com/wiki/Entry_Area , https://stopgame.ru/show/81230/the_witness_prohozhdenie 2026-12-24 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 2 sources, 1 language] [translated from: Russian] for the StopGame page (row 8 has two English sources; rows 10 and 11 have a second language)
 
 | # | Branch | tier | refs |
 |---|---|---|---|
-| 9 | Side gate (a locked wooden gate near the entry area): return to the two-solution courtyard tower panel, enable its other switch (the one that leads out the back of the tower), then walk the trail looping around the walls to a door with a panel; beyond it a broken wall and a tree, with an audio log and a discarded triangle panel nearby | late-game | [19][30] |
-| 12 | Pillar and floor puzzle: a pillar covered in triangle symbols activates a larger ground puzzle nearby; both count toward the panel total. Neither source gives its position on the map [unlock-chain incomplete] | late-game | [19] |
+| 12 | Pillar and floor puzzle: a pillar covered in triangle symbols switches on a larger floor puzzle beside it; both count toward the panel total. Both are in the walled courtyard itself, by its patio, and can be done before the laser gate is opened | late-game | [19][d1][d2] |
 
-_source: https://thewitness.fandom.com/wiki/Entry_Area , https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Single source -- verify · class:community-wiki]
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit , https://thewitness.fandom.com/wiki/Entry_Area 2026-12-24 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 3 sources, 1 language]
 
 ## Common confusions and warnings
 
 | Warning | tier | refs |
 |---|---|---|
 | If you plan to explore further, re-solve the two-exit panel after taking the top exit, because the top exit alone leaves the bottom part of the panel unopened (TrueAchievements' advice) | late-game | [2] |
-| The cliffside gate and the side gate are different doors (rows 8 and 9), unlike P1's single "cliffside gate" entry; both hang off the two-exit courtyard panel | late-game | [2][19] |
-| After the ending, a code box in the Caves re-locks the courtyard gate | story | [29][30] |
+| The "cliffside door" and the "side gate" of different guides are one place (row 8). The two-exit courtyard panel has two results only: the bottom exit helps free the laser gate, the top exit opens the way behind the fort | late-game | [d1][d2] |
+| The gate panel can also shut the courtyard gate again, with the code from the seventh box (`nav/late_area.md`) | story | [29][30][d1][d2] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://thewitness.fandom.com/wiki/Entry_Area , https://thewitness.fandom.com/wiki/Caves , https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki] (the first row is [Single source -- verify · class:editorial-en])
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit , https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://thewitness.fandom.com/wiki/Entry_Area , https://thewitness.fandom.com/wiki/Caves , https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language] (the first row is [Single source -- verify · class:editorial-en])
 
 ## Save and return
 
@@ -100,7 +99,7 @@ _source: dependencies.md DEP-001 (derived from the files the row cites) 2026-12-
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-019: the top exit of the two-exit tower panel opens the cliffside door behind the fort.
 > **Cross-system dependency** -- see `dependencies.md` DEP-020: solving the courtyard sun opens an alternate passage you cannot leave until you restart or re-solve the panel.
-> **Cross-system dependency** -- see `dependencies.md` DEP-022: per the wiki, the seventh Caves box re-locks the first courtyard gate (disputed).
+> **Cross-system dependency** -- see `dependencies.md` DEP-022: the seventh box's code shuts the first courtyard gate again.
 
 _source: dependencies.md DEP-019, DEP-020, DEP-022 (derived from the files each row cites) 2026-12-09 · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_
 
@@ -117,5 +116,7 @@ _source: dependencies.md DEP-019, DEP-020, DEP-022 (derived from the files each 
 | [30] | https://thewitness.fandom.com/wiki/Audio_Logs | late-game |
 | [32] | https://www.gamepressure.com/thewitness/walkthrough-the-fort-in/z6845e | late-game |
 | [38] | https://stopgame.ru/show/81230/the_witness_prohozhdenie (Russian) | story |
+| [d1] | https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt (every panel and door of the unmodified game, from a community randomizer) | story |
+| [d2] | https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit (speedrunners' route document, version 6) | story |
 
 _source: https://thewitness.fandom.com/wiki/Entry_Area 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]

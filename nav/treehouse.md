@@ -1,7 +1,7 @@
 # Nav -- Treehouse (z-tree)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (laser area; console achievement "Treehouses")
@@ -46,7 +46,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/12 2026-1
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/12 , https://www.speedrun.com/thewitness/guides/tso34 , https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en] (the third row is [Single source -- verify · class:forum], the last [Single source -- verify · class:community-wiki])
 
-> **Cross-system dependency** -- see `dependencies.md` DEP-005: the Treehouse is reached by boat; where the boat is first unlocked is disputed.
+> **Cross-system dependency** -- see `dependencies.md` DEP-005: the Treehouse is reached by boat, started at the Quarry boathouse, the Jungle beach or the Marsh.
 > **Cross-system dependency** -- see `dependencies.md` DEP-006: the back exit drops a bridge to the Keep.
 
 _source: dependencies.md DEP-005, DEP-006 (derived from the files each row cites) 2026-12-09 · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_

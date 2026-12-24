@@ -1,7 +1,7 @@
 # The Witness -- Mechanics Reference
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 Core game-system rules for The Witness. The game has no combat, inventory or crafting. Its systems are the puzzle interface and the island's progression structure. Rows carry a `tier`; the table's `_source:` line carries the strictest. Reference numbers resolve in the Sources table at the end.
@@ -17,10 +17,10 @@ _source: https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) , https://t
 | Fact | tier | refs |
 |---|---|---|
 | There are eleven lasers, one per laser area; solving an area's panels lets you fire its laser toward the Mountain. The areas can be done in any order once the first courtyard gate is open | none | [41][37][4] |
-| Gating inside the open island: the Mountain needs several lasers (seven per GRYOnline, GamePressure, the wiki, the speedrun category digest and a Steam answer, eight per TrueAchievements alone; P2 weight: seven; the Desert laser also needs a Town reflector turned toward the Mountain) | late-game | [37][30][31][48][p2-22][p2-31][p2-40] |
+| Gating inside the open island: the Mountain needs seven lasers (TrueAchievements alone says eight; the Desert laser also needs a Town reflector turned toward the Mountain) | late-game | [37][30][31][48][p2-22][p2-31][p2-40][d1][d2] |
 | Activating all eleven opens further content beyond the Mountain | late-game | [41][5] |
 
-_source: https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://thewitness.fandom.com/wiki/Getting_started , https://www.trueachievements.com/game/The-Witness/walkthrough/5 2026-12-09 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 3 sources, 2 languages] for the first row; [Contradicted across sources -- see notes] for the second; [translated from: Polish] for the GRYOnline claims
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit , https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://thewitness.fandom.com/wiki/Getting_started , https://www.trueachievements.com/game/The-Witness/walkthrough/5 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 3 sources, 2 languages] for the first row; [Confirmed: 5 sources, 2 languages] for the second; [translated from: Polish] for the GRYOnline claims
 
 ## Further pointers
 
@@ -42,9 +42,9 @@ _source: https://thewitness.fandom.com/wiki/Getting_started , https://thewitness
 | A game-file counter quirk: riding every elevator both up and down matters for the last panels | late-game | [49] |
 | After the main finish the game puts the player back at the start; load the last autosave (before the final box) to continue | story | [32][34] |
 
-_source: https://thewitness.fandom.com/wiki/Getting_started , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 , https://www.trueachievements.com/game/The-Witness/walkthrough/19 , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language] for the first two rows; [Single source -- verify · class:forum] for the third row; [Confirmed: 2 sources, 1 language] for the last row. P2 added the save facts: the game autosaves with no manual save and no save indicator found, the save near the end is disputed, and the trigger timing was not found in any page read ([Hypothesis -- unverified]); see Support Topology in `nav/architecture.md`.
+_source: https://thewitness.fandom.com/wiki/Getting_started , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 , https://www.trueachievements.com/game/The-Witness/walkthrough/19 , https://www.gamepressure.com/thewitness/challenge/z88574 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language] for the first two rows; [Single source -- verify · class:forum] for the third row; [Confirmed: 2 sources, 1 language] for the last row. P2 added the save facts: the game autosaves with no manual save and no save indicator found, the ending leaves older saves alone, and the trigger timing was not found in any page read ([Hypothesis -- unverified]); see Support Topology in `nav/architecture.md`.
 
-> **Cross-system dependency** -- see `dependencies.md` DEP-008: the summit box needs seven lasers (eight per one source).
+> **Cross-system dependency** -- see `dependencies.md` DEP-008: the summit box needs seven lasers.
 > **Cross-system dependency** -- see `dependencies.md` DEP-021: after the main finish, load the last autosave to keep playing.
 > **Cross-system dependency** -- see `dependencies.md` DEP-024: ride every elevator both ways for a 100% count.
 
@@ -58,6 +58,8 @@ _source: dependencies.md DEP-008, DEP-021, DEP-024 (derived from the files each 
 | [4] | https://thewitness.fandom.com/wiki/Getting_started | none |
 | [5] | https://thewitness.fandom.com/wiki/Caves_(Walkthrough) | story |
 | [8] | https://thewitness.fandom.com/wiki/Briefcases | late-game |
+| [d1] | https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt (every panel and door of the unmodified game, from a community randomizer) | story |
+| [d2] | https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit (speedrunners' route document, version 6) | story |
 | [10] | https://thewitness.fandom.com/wiki/Entry_Area_(Walkthrough) | story |
 | [30] | https://www.trueachievements.com/game/The-Witness/walkthrough/5 | none |
 | [31] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | late-game |

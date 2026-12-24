@@ -1,7 +1,7 @@
 # Audio logs -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 Audio logs are the game's main collectible: recorded quotes from real scholars and thinkers, found on the island. The wiki and GRYOnline give different totals (P2 offers a reading of the difference at the end of this file, [Hypothesis -- unverified]; a second full per-log list was not read: [location inventory incomplete]). Rows carry a `tier`; the table tag carries the strictest. No log is permanently missable in any source read (Hypothesis, unverified). Reference numbers resolve in the Sources table at the end.
@@ -23,7 +23,7 @@ _source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.
 | Monastery (1) | among the openings of the left window after the puzzle switch opens the windows | needs the bonsai and shutter puzzle | progression | [7] |
 | Town (4 of 5) | the bell tower; two under a church window; the side of a building facing the dock | always available | progression | [7] |
 | Town (1 of 5) | in the grass behind the Town's monolith; the dock-facing log's building is the one with the reflecting panel | always available | late-game | [7][31] |
-| Entry Area, side gate (1) | lying by a broken wall and tree behind the cliffside gate | needs the courtyard top wire set (the cliffside gate area) | late-game | [7][10] |
+| Entry Area, side gate (1) | lying by a broken wall and tree, past the wooden gate and the panel door behind the fort (`nav/entry_area.md`, row 8) | needs the courtyard panel's top wire set | late-game | [7][10] |
 | Peninsula (1) | the wall right of the central steps | reached from the Jungle beach | late-game | [7] |
 | Shipwreck (1) | the elevated cabin, near a broken control panel | via the Keep walkway or by boat | late-game | [7] |
 | Mountain (2) | a rock in the middle of the waterfall; behind the summit statue | needs the Mountain climb | late-game | [7] |

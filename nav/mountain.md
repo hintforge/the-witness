@@ -5,7 +5,7 @@ min-puzzle-tier: 2
 # Nav -- Mountain (z-mount, z-end)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (no laser of its own)
@@ -61,14 +61,14 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 , http
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 , https://www.trueachievements.com/game/The-Witness/walkthrough/19 , https://www.gamepressure.com/thewitness/guide/z8856e , https://thewitness.fandom.com/wiki/Caves , https://www.gry-online.pl/poradniki/the-witness/wyzwanie/zd142ea 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 2 sources, 1 language] [translated from: Polish] for the GRYOnline page (a Russian republication repeats row 8 and is not counted)
 
-## Conflicts kept
+## Questions the sources answered differently
 
 | Question | What the sources say | tier | refs |
 |---|---|---|---|
-| Lasers needed for the box | Seven per GRYOnline, GamePressure, the wiki, the speedrun category "7 Lasers" (a digest of the speedrun.com API, not page text) and a Steam answer; eight per TrueAchievements only. Weight: seven. | late-game | [3][22][31][35][40][44] |
-| Where the game saves | A Steam user says the game "creates a save right before the end"; another says it saves after getting into the elevator and that the doors can be opened from inside; a third found a save from far earlier on one run and the right one on a re-run. TrueAchievements and GRYOnline tell players to load the last save after the ending and arrive in the elevator. StopGame says everything solved is reset after the end and advises not entering the mountain before collecting the side puzzles, while its own commenter says you can enter the mountain and just not start a new game | story | [17][36][38][39] |
+| Lasers needed for the box | Seven open the box; all eleven open its second exit. The game's panel table, the speedrun document ("7 laser box", "11 laser box"), GRYOnline, GamePressure and the wiki agree; TrueAchievements alone says eight | late-game | [d1][d2][3][22][31][35][40][44] |
+| Where the game saves | A Steam user says the game "creates a save right before the end"; another says it saves after getting into the elevator and that the doors can be opened from inside; a third found a save from far earlier on one run and the right one on a re-run. TrueAchievements and GRYOnline tell players to load the last save after the ending and arrive in the elevator. StopGame says everything solved is reset after the end and advises not entering the mountain before collecting the side puzzles, while its own commenter says you can enter the mountain and just not start a new game. Settled 2026-12-24: the ending does not touch older saves; the speedrun route rides the elevator, then loads the save and goes on into the Caves. The exact moment of the save stays unknown | story | [17][36][38][39][d2] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/5 , https://thewitness.fandom.com/wiki/Mountain , https://www.gamepressure.com/thewitness/guide/z8856e , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 , https://www.speedrun.com/api/v1/games/thewitness/categories , https://steamcommunity.com/app/210970/discussions/0/458607518209693084 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Contradicted across sources -- see notes] [translated from: Polish] for the GRYOnline page and [translated from: Russian] for the StopGame page; the speedrun figure is a digest (WebFetch summarised the JSON, page text not seen)
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit , https://www.trueachievements.com/game/The-Witness/walkthrough/5 , https://thewitness.fandom.com/wiki/Mountain , https://www.gamepressure.com/thewitness/guide/z8856e , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 , https://www.speedrun.com/api/v1/games/thewitness/categories , https://steamcommunity.com/app/210970/discussions/0/458607518209693084 2026-12-24 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 3 sources, 2 languages] for what is settled in each row [translated from: Polish] for the GRYOnline page and [translated from: Russian] for the StopGame page; the speedrun figure is a digest (WebFetch summarised the JSON, page text not seen)
 
 | Fact | tier | refs |
 |---|---|---|
@@ -78,7 +78,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/5 , https
 
 _source: https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 , https://www.trueachievements.com/game/The-Witness/walkthrough/19 , https://thewitness.fandom.com/wiki/Mountain 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:forum] (the third row has two sources, TrueAchievements and the wiki)
 
-> **Cross-system dependency** -- see `dependencies.md` DEP-008: the summit box needs seven lasers (eight per one source).
+> **Cross-system dependency** -- see `dependencies.md` DEP-008: the summit box needs seven lasers.
 > **Cross-system dependency** -- see `dependencies.md` DEP-009: all eleven lasers, the Desert one via the Town reflector, expose the second exit on the underside of the summit box, which leads on to the Caves.
 > **Cross-system dependency** -- see `dependencies.md` DEP-021: after the main finish, load the last autosave to keep playing.
 
@@ -101,5 +101,7 @@ _source: dependencies.md DEP-008, DEP-009, DEP-021 (derived from the files each 
 | [39] | https://steamcommunity.com/app/210970/discussions/0/458607518209693084 | story |
 | [40] | https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 | story |
 | [44] | https://www.speedrun.com/api/v1/games/thewitness/categories (digest only) | progression |
+| [d1] | https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt (every panel and door of the unmodified game, from a community randomizer) | story |
+| [d2] | https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit (speedrunners' route document, version 6) | story |
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/18 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:editorial-en]

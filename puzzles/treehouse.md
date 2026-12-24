@@ -1,7 +1,7 @@
 # Treehouse -- puzzles and gates
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P1 (2026-12-09)
 
 A swamp-side village reached by boat, with star pairs, colour tiles and tetris. Multi-exit panels change routes; a timed shack door holds the laser. Console achievement name: "Treehouses". Do not confuse the laser area with the Tree House dock or with the "Tree Temple" other guides use for the Monastery.
@@ -14,7 +14,7 @@ A swamp-side village reached by boat, with star pairs, colour tiles and tetris. 
 
 _source: https://thewitness.fandom.com/wiki/Treehouse_(Walkthrough) 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-> **Cross-system dependency** -- see `dependencies.md` DEP-005: the Treehouse is reached by boat; where the boat is first unlocked is disputed.
+> **Cross-system dependency** -- see `dependencies.md` DEP-005: the Treehouse is reached by boat, started at the Quarry boathouse, the Jungle beach or the Marsh.
 > **Cross-system dependency** -- see `dependencies.md` DEP-006: the back exit drops a bridge to the Keep.
 
 _source: dependencies.md DEP-005, DEP-006 (derived from the files each row cites) 2026-12-09 · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_

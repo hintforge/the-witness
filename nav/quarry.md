@@ -1,7 +1,7 @@
 # Nav -- Quarry and Logging Facility (z-quarry)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (laser area; console achievement "Quarry")
@@ -16,10 +16,10 @@ Names: Quarry (console, wiki), Kamieniolom (GRYOnline), a Russian guide's "quarr
 |---|---|---|---|---|---|
 | E6 | from z-shady | conditional | Through the Shady Trees forest, or through the two locked doors at the dam | progression | [7] |
 | E30 | z-tree | conditional | By boat from the boathouse | progression | [7][10] |
-| E8 | boat docks | fast-travel | The boat panel (outlined as a boat) lives in the boathouse (gate 6); whether this is where the boat is first unlocked is disputed | progression | [7][10] |
+| E8 | boat docks | fast-travel | The boat panel (outlined as a boat) lives in the boathouse (gate 6); it works from the first visit, as do the ones at the Jungle beach and the Marsh | progression | [7][10][d1] |
 | E31 | z-lake | optional | Walk or by boat | late-game | [7] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/9 , https://www.trueachievements.com/game/The-Witness/walkthrough/12 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://www.trueachievements.com/game/The-Witness/walkthrough/9 , https://www.trueachievements.com/game/The-Witness/walkthrough/12 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 ## Sequential gates
 
@@ -48,7 +48,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/9 , https
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/5 , https://www.trueachievements.com/game/The-Witness/walkthrough/12 , https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en] (the last row is [Single source -- verify · class:community-wiki])
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-003: the dam doors need a Tetris-block panel, taught in the Marsh; the Shady Trees back door avoids them (a recommended order).
-> **Cross-system dependency** -- see `dependencies.md` DEP-005: the Treehouse is reached by boat; where the boat is first unlocked is disputed.
+> **Cross-system dependency** -- see `dependencies.md` DEP-005: the Treehouse is reached by boat, started at the Quarry boathouse, the Jungle beach or the Marsh.
 
 _source: dependencies.md DEP-003, DEP-005 (derived from the files each row cites) 2026-12-09 · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
@@ -59,6 +59,7 @@ _source: dependencies.md DEP-003, DEP-005 (derived from the files each row cites
 | [3] | https://www.trueachievements.com/game/The-Witness/walkthrough/5 | progression |
 | [7] | https://www.trueachievements.com/game/The-Witness/walkthrough/9 | progression |
 | [10] | https://www.trueachievements.com/game/The-Witness/walkthrough/12 | progression |
+| [d1] | https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt (every panel and door of the unmodified game, from a community randomizer) | progression |
 | [30] | https://thewitness.fandom.com/wiki/Audio_Logs | progression |
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/9 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]

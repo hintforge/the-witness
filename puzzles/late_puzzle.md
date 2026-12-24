@@ -5,7 +5,7 @@ min-puzzle-tier: 3
 # A late puzzle and the area around it -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 A withheld discovery: every row is story tier. The Challenge is not on the island surface and not part of the ordinary panels; its puzzles are random within fixed types. Reference numbers resolve in the Sources table at the end.
@@ -23,9 +23,9 @@ _source: https://thewitness.fandom.com/wiki/Caves_(Walkthrough) 2026-12-09 · ca
 | Speedrunners' Challenge Pause Glitch: pausing with ESC right after the second triangle panel shuts all panels down and stops the music while the pillars are still turning on, giving unlimited time on the pillars | story | [47] |
 | Accessibility: it has colour-based puzzles but no sound-based ones. Some stages use bright flashing coloured lights | story | [28][22] |
 | The cavern: square floor puzzles with posts, tunnels of blue tiles, green and orange tile alcoves, an elevator with three panels (each counted), and shortcuts to the Swamp, the Town and the Windmill and Desert Ruins. One puzzle in the middle-top alcove opens a hidden door behind you for good, which leads to the record player and music box | story | [5] |
-| Whether the main finish must come before the Challenge is disputed: the wiki says yes, TrueAchievements treats the main finish and the Challenge as a fork, and GamePressure tells players who have finished to reload the last autosave and start on the lift. P2 weight: not required, a save from before the final elevator is enough (TrueAchievements, GRYOnline, the speedrun "All Lasers" rules digest and a Steam reader); the wiki says the reverse and no first-hand source settles it | story | [5][31][34][p2-16][p2-29][p2-36][p2-40][p2-44] |
+| The main finish need not come before the Challenge: the way in depends on the eleven lasers and the triangle panel by the statue, nothing after them, and the speedrun route for it goes straight there. A player who has already finished loads the older save and starts on the lift. (The wiki alone says the game must be beaten first) | story | [d1][d2][5][31][34][p2-16][p2-29][p2-36][p2-40][p2-44] |
 
-_source: https://thewitness.fandom.com/wiki/Caves_(Walkthrough) , https://www.gamepressure.com/thewitness/challenge/z88574 , https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) , https://www.trueachievements.com/game/The-Witness/walkthrough/18 , https://speedrun.com/thewitness/guides/tso34 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · achievement: Challenge · achievement-hidden: yes · trigger_type: mastery_ [Confirmed: 2 sources, 1 language] for rows 1 to 4 and the last row (the last row also carries [Contradicted across sources -- see notes]); [Single source -- verify · class:community-wiki] for the reward and cavern rows; [Single source -- verify · class:editorial-en] for the accessibility row
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit , https://thewitness.fandom.com/wiki/Caves_(Walkthrough) , https://www.gamepressure.com/thewitness/challenge/z88574 , https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) , https://www.trueachievements.com/game/The-Witness/walkthrough/18 , https://speedrun.com/thewitness/guides/tso34 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · achievement: Challenge · achievement-hidden: yes · trigger_type: mastery_ [Confirmed: 2 sources, 1 language] for rows 1 to 4 and the last row; [Single source -- verify · class:community-wiki] for the reward and cavern rows; [Single source -- verify · class:editorial-en] for the accessibility row
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-009: all eleven lasers, the Desert one via the Town reflector, expose the second exit on the underside of the summit box, which leads on to the Caves.
 > **Cross-system dependency** -- see `dependencies.md` DEP-010: the Challenge's reward is the fourth film code.
@@ -46,6 +46,8 @@ _source: dependencies.md DEP-009, DEP-010, DEP-016, DEP-017 (derived from the fi
 | [34] | https://www.gamepressure.com/thewitness/challenge/z88574 | story |
 | [41] | https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) | story |
 | [p2-16] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | story |
+| [d1] | https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt (every panel and door of the unmodified game, from a community randomizer) | story |
+| [d2] | https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit (speedrunners' route document, version 6) | story |
 | [p2-29] | https://thewitness.fandom.com/wiki/Caves | story |
 | [p2-36] | https://www.gry-online.pl/poradniki/the-witness/wyzwanie/zd142ea (Polish) | story |
 | [p2-40] | https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 | story |

@@ -1,7 +1,7 @@
 # Nav -- Glass Factory (z-glass)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (2026-12-09)
 
 **Type:** tutorial zone (no laser; teaches symmetry)
@@ -41,9 +41,9 @@ The panels that open the first Symmetry Island gate (the P1 open question) are t
 |---|---|---|
 | A discarded triangle panel lies at the water's edge below the roof stairs: from the entrance go back up the path toward the entry area, onto the rocks to the roof, then down the stairs to the water's edge | late-game | [20] |
 | GamePressure puts a triangle panel on the workshop's roof, reached from the rocks beside the path | late-game | [33][20] |
-| A boat-summon switch is inside the workshop (GamePressure) | progression | [33] |
+| The panel by the water behind the back wall calls the boat, but only once the boat has been started at the Quarry boathouse, the Jungle beach, the Marsh or the Treehouse | progression | [33][d1] |
 
-_source: https://thewitness.fandom.com/wiki/Glass_Factory , https://www.gamepressure.com/thewitness/walkthrough-waterside-workshop-in/z78465 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 2 sources, 1 language] (the first row is [Single source -- verify · class:community-wiki])
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://thewitness.fandom.com/wiki/Glass_Factory , https://www.gamepressure.com/thewitness/walkthrough-waterside-workshop-in/z78465 2026-12-24 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Confirmed: 2 sources, 1 language] (the first row is [Single source -- verify · class:community-wiki])
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-002: the last distorted tile on the central construct powers the first gate of Symmetry Island.
 
@@ -61,5 +61,6 @@ _source: dependencies.md DEP-002 (derived from the files the row cites) 2026-12-
 | [25] | https://thewitness.fandom.com/wiki/Orchard | late-game |
 | [33] | https://www.gamepressure.com/thewitness/walkthrough-waterside-workshop-in/z78465 | late-game |
 | [38] | https://stopgame.ru/show/81230/the_witness_prohozhdenie (Russian) | none |
+| [d1] | https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt (every panel and door of the unmodified game, from a community randomizer) | progression |
 
 _source: https://thewitness.fandom.com/wiki/Glass_Factory 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]

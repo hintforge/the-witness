@@ -46,10 +46,10 @@ _source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.gry-online.
 | Tool | Coverage and evidence | Status and access check | How a person could use it | tier |
 |---|---|---|---|---|
 | The Witness Wiki obelisk pages (Desert, River, Monastery, Tree House, Quarry, Town) and the Environmental Puzzles page, https://thewitness.fandom.com/wiki/Environmental_Puzzles | Location-organised inventory of the world-traced puzzles (text; screenshots not read); counts sum to 135 | Read at P1 (a plain fetch was refused; a browser read worked) | See `puzzles/late_discovery.md` | late-game |
-| The Witness Wiki, Briefcases, https://thewitness.fandom.com/wiki/Briefcases | Vault inventory (6 vaults) | Read at P1; 6 versus 7 stashes disagreement | See `items/briefcases_and_videos.md` | late-game |
+| The Witness Wiki, Briefcases, https://thewitness.fandom.com/wiki/Briefcases | Vault inventory (6 vaults) | Read at P1 and again 2026-12-24; all six located | See `items/briefcases_and_videos.md` | late-game |
 | The in-world Lake map | Island-shaped lake marking lasers, audio logs, video codes, discarded triangle panels and monoliths | Described by GRYOnline and a Steam thread; not seen in game | A progress check without a guide | late-game |
 | The Load Game counter "523 +135 +6" | In-game completion counter | Described by the wiki and a Steam thread; a 520-of-523 case is unexplained | See `mechanics.md` | late-game |
-| Reddit "522 club" list of easy-to-miss last panels, https://www.reddit.com/r/TheWitness/comments/43lgdq/522_club_lets_document_easytomiss_last_puzzles/ | Completion-gap list; load-bearing for the 520-of-523 question | [Reddit source unreachable -- canonical URL above]. Not readable without a login (2026-12-09) | Read it in a logged-in browser | late-game |
+| Reddit "522 club" list of easy-to-miss last panels, https://www.reddit.com/r/TheWitness/comments/43lgdq/522_club_lets_document_easytomiss_last_puzzles/ | Completion-gap list; the speedrunners' checklist now in `sections/missables.md` covers most of the 520-of-523 question | [Reddit source unreachable -- canonical URL above]. Not readable without a login (2026-12-09) | Read it in a logged-in browser | late-game |
 
 _source: https://thewitness.fandom.com/wiki/Environmental_Puzzles , https://thewitness.fandom.com/wiki/Briefcases , https://steamcommunity.com/app/210970/discussions/4/3060743663463229387 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
@@ -77,15 +77,15 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/3 , https
 
 | Gap | tier |
 |---|---|
-| Default PC keyboard and controller bindings were not recovered (glyph tables lost in text; P2 re-read both pages and lost them again). Settings tab names are unverified (no live menu was opened and no source shows one) | none |
-| Per-area regular-panel counts were not found in P1 or P2; the only area counted is the Desert (TrueAchievements numbers its panels 1 to 30). The best figure is 523 panels in total | none |
+| The full default key and button tables were not recovered: both guide pages draw the keys as pictures (read three times). Known for PC: left click or Space to start drawing, Shift to run. Settings tab names are unverified (no live menu was opened and no source shows one) | none |
+| Panels per area that count toward 523 are not listed anywhere read. A count of every panel that exists (585, including ones that do not count) is in `puzzles/index.md` | none |
 | No video segment was transcribed (no transcript tool) in P1 or P2, for any area. The one video-adjacent evidence is a text speedrun guide | none |
-| P2 gaps: per-area autosave points and any save indicator were not found; the Entry pillar and floor puzzle position, the Shipwreck doorway's panel, the Entry courtyard panel names and the vault inventory (4 of 7 located) stay [unlock-chain incomplete] or [location inventory incomplete]; The Bay was not read | late-game |
+| Still open: per-area autosave points and any save indicator; The Bay was not read | late-game |
 | No semantic version string was found; only a Steam changenumber. Japanese sources were not searched and Russian pages were identified but not read | none |
-| The laser count needed for the Mountain stays disputed (7 per five publications, 8 per one) and the audio-log count (41 or 49) rests only on an arithmetic reading; neither is settled by a first-hand source | late-game |
+| The audio-log count (41 or 49) rests on an arithmetic reading, not on a first-hand source | late-game |
 | The Steam page never displays the second entry's name; the name rests on secondary sources | late-game |
 | The ending cutscene itself was not described in any page read | story |
-| Glass Factory panel names are still not given by any source; P2 recovered the Mountain interior's door, wire and lift chain at gate level (`nav/mountain.md`) but not the autosave points inside | late-game |
+| The autosave points inside the Mountain are not given by any source | late-game |
 
 _source: https://thewitness.fandom.com/wiki/Getting_started , https://www.pcgamingwiki.com/wiki/The_Witness 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
 
@@ -97,16 +97,8 @@ _source: https://thewitness.fandom.com/wiki/Getting_started , https://www.pcgami
 | Controller support | Steam: "Partial Controller Support"; PCGamingWiki: full | `controls.md` | none |
 | Captions | Steam tag "Captions available" versus PCGamingWiki "statement on Steam store page is incorrect" | `settings.md` | none |
 | Laser order and recommended order | TrueAchievements gives an order; GRYOnline says free | `nav/architecture.md` | progression |
-| Where the boat is first unlocked | Six claims: south of the Jungle (GRYOnline); a dock past the Town (wiki); an early Quarry visit (TrueAchievements); a switch inside the Glass Factory (GamePressure); a pier "and also at the sawmill" (StopGame); a Marsh door pair that opens a dock. No first-hand source; P2's reading (each dock end has its own summon panel) is a hypothesis | `nav/architecture.md` edge E8 | progression |
 | Audio-log count | 49 (wiki) versus 41 (GRYOnline); P2 offers a [Hypothesis -- unverified] reading, kept in `items/audio_logs.md` | `items/audio_logs.md`, `nav/architecture.md` | progression |
-| Lasers needed for the Mountain | 7 (GRYOnline, GamePressure, the wiki, the speedrun categories, a Steam answer) versus 8 (TrueAchievements alone); P2 weight: seven | `nav/architecture.md` edge E11, `mechanics.md`, `puzzles/final_area.md`, `nav/mountain.md` | late-game |
-| Whether the main finish must precede the Challenge and the Caves | Wiki: yes; TrueAchievements, GRYOnline, the speedrun rules digest and a Steam reader: no; P2 weight: not required | `nav/architecture.md` edge E15, `puzzles/late_puzzle.md`, `nav/late_area.md` | story |
-| Seventh box and briefcase count | Wiki Lake page: 6 vaults, 6 videos; wiki Caves page: a seventh box that relocks the first courtyard gate; GRYOnline: 7 stashes with the seventh unlocking the cinema; a Steam player reports "5 out of 6 lines" | `items/briefcases_and_videos.md`, `nav/windmill.md` | story |
-| Number of discarded triangle panels | 14 (wiki Lake page) versus "a few dozen" (GRYOnline) | `items/briefcases_and_videos.md`, `nav/architecture.md` | late-game |
-| Number of monoliths | 6 (GRYOnline, the wiki pages) versus 5 (one 2016 StopGame commenter) | `items/briefcases_and_videos.md` | late-game |
-| Which Bunker elevator floor is cut off | The wiki: the fourth wire is broken and the fifth skips it; TrueAchievements: the cable to floor 5 is broken | `nav/bunker.md`, `puzzles/bunker.md`, `sections/missables.md` | progression |
-| Whether the game saves right before the end and what the ending resets | A Steam user: it saves at the final elevator; StopGame: everything solved is reset after the end; TrueAchievements and GRYOnline: load the last autosave and arrive in the elevator | `nav/architecture.md` Support Topology, `nav/mountain.md` | story |
-| Number of endings | Two confirmed; a third variant (GamesRadar's "secret ending") unconfirmed | `sections/endings.md` | story |
+| Number of monoliths | 6 (GRYOnline, the wiki pages, the game's panel table) versus 5 (one 2016 StopGame commenter); six is right | `items/briefcases_and_videos.md` | late-game |
 
 _source: https://store.steampowered.com/app/210970/The_Witness/ , https://www.pcgamingwiki.com/wiki/The_Witness , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://thewitness.fandom.com/wiki/Briefcases , https://gamesradar.com/the-witness-walkthrough-puzzle-solutions-guide/21 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Contradicted across sources -- see notes]
 

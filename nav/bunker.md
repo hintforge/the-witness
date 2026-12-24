@@ -1,7 +1,7 @@
 # Nav -- Bunker / Greenhouse (z-bunker)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (laser area; console achievement "Bunker")
@@ -31,13 +31,13 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/14 , http
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/14 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 
-## Conflict kept: which floor of the elevator is cut off
+## The floor the elevator will not stop at
 
 | Fact | tier | refs |
 |---|---|---|
-| TrueAchievements: the cable that would take you to the green room (floor 5) is broken and the elevator will not move there. The wiki walkthrough (`puzzles/bunker.md`) says the fourth wire is broken and the fifth skips it. The floor numbering and the wire numbering may differ; neither source is first-hand. Logged in `limitations.md` | progression | [12] |
+| It is the green-lit room, one floor below the roof: its cable is broken, so no right answer stops there (TrueAchievements numbers it floor 5; the wiki walkthrough's "fourth wire" counts another way). To get in, start from the roof and draw a wrong answer so the elevator sinks, then step off as it passes the green room. Two wrong answers in quick succession make it sink faster | progression | [12][30][d2] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/14 , https://thewitness.fandom.com/wiki/Bunker_(Walkthrough) 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+_source: https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit , https://www.trueachievements.com/game/The-Witness/walkthrough/14 , https://thewitness.fandom.com/wiki/Audio_Logs 2026-12-24 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 1 language]
 
 ## Optional branch and return
 
@@ -48,7 +48,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/14 , http
 
 _source: https://thewitness.fandom.com/wiki/Audio_Logs , https://www.trueachievements.com/game/The-Witness/walkthrough/13 , https://www.trueachievements.com/game/The-Witness/walkthrough/14 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:community-wiki] (the second row is [Single source -- verify · class:editorial-en])
 
-> **Cross-system dependency** -- see `dependencies.md` DEP-027: a broken elevator cable can strand you upstairs; which floor is disputed.
+> **Cross-system dependency** -- see `dependencies.md` DEP-027: the elevator does not stop at the green-lit room, whose cable is broken.
 
 _source: dependencies.md DEP-027 (derived from the files the row cites) 2026-12-09 · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
@@ -60,5 +60,6 @@ _source: dependencies.md DEP-027 (derived from the files the row cites) 2026-12-
 | [12] | https://www.trueachievements.com/game/The-Witness/walkthrough/14 | progression |
 | [16] | https://www.trueachievements.com/game/The-Witness/walkthrough/18 | progression |
 | [30] | https://thewitness.fandom.com/wiki/Audio_Logs | progression |
+| [d2] | https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit (speedrunners' route document, version 6) | progression |
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/14 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]

@@ -1,10 +1,10 @@
 # Quarry (with the Logging Facility) -- puzzles and gates
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P1 (2026-12-09)
 
-An elevated machinery area that introduces the elimination mark. Opened through two locked doors or through Shady Trees. TrueAchievements has players take a short early trip here to get the boat (where the boat is unlocked is disputed; see `nav/architecture.md` edge E8). The Logging Facility is a building inside the Quarry; the Areas page's "Logging" most likely stands for Shady Trees (Hypothesis, unverified).
+An elevated machinery area that introduces the elimination mark. Opened through two locked doors or through Shady Trees. TrueAchievements has players take a short early trip here to get the boat (its panel here works from the first visit; the other docks are in `nav/architecture.md` edge E8). The Logging Facility is a building inside the Quarry; the Areas page's "Logging" most likely stands for Shady Trees (Hypothesis, unverified).
 
 | Fact | tier | refs |
 |---|---|---|

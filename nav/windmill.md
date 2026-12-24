@@ -5,7 +5,7 @@ min-puzzle-tier: 2
 # Nav -- Windmill and underground theatre (z-wind)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (2026-12-09)
 
 **Type:** optional zone (no laser)
@@ -31,7 +31,7 @@ _source: https://thewitness.fandom.com/wiki/Windmill 2026-12-09 · capture: brow
 | # | Gate | tier | refs |
 |---|---|---|---|
 | 1 | Entrance tile puzzle (the second tile has two solutions; one of them activates the windmill) | late-game | [24] |
-| 2 | Underground A/V room: one entrance panel, one triangle panel, and two at the back door (any one opens a passage to the Town docks) | late-game | [24] |
+| 2 | Underground A/V room: one entrance panel, one triangle panel, and two at the back door (any one opens a passage to the Town docks). Both back-door panels count toward the panel total | late-game | [24][d1] |
 | 4 | A discarded panel at the bottom of the hexagon-shaped corridor | late-game | [24] |
 
 _source: https://thewitness.fandom.com/wiki/Windmill 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Single source -- verify · class:community-wiki]
@@ -42,16 +42,16 @@ _source: https://thewitness.fandom.com/wiki/Windmill 2026-12-09 · capture: brow
 
 _source: https://thewitness.fandom.com/wiki/Windmill , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://stopgame.ru/show/81230/the_witness_prohozhdenie 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 3 sources, 3 languages] [translated from: Polish] for the GRYOnline page and [translated from: Russian] for the StopGame page
 
-## Conflict kept: how many vaults and videos
+## How many vaults and videos
 
 | Source | Count | tier | refs |
 |---|---|---|---|
 | Wiki Lake page | six videos, six vaults, six clams on the lake map | late-game | [23] |
-| GRYOnline | seven vaults: six with video codes and a seventh unlocking the cinema | story | [35] |
-| Wiki Caves page | the seventh box holds the code that re-locks the entry gate | story | [29] |
+| Settled 2026-12-24 | Six vaults and six videos, all placed in `items/briefcases_and_videos.md`. The seventh box holds no film code | story | [d1][23][35] |
+| Wiki Caves page, the game's panel table | the seventh box holds the code that shuts the entry gate again | story | [29][d1] |
 | A Steam player | "5 out of 6 lines" found | late-game | [40] |
 
-_source: https://thewitness.fandom.com/wiki/Lake , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://thewitness.fandom.com/wiki/Caves , https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Contradicted across sources -- see notes] [translated from: Polish] for the GRYOnline row
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://thewitness.fandom.com/wiki/Lake , https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf , https://thewitness.fandom.com/wiki/Caves , https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 2026-12-24 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 2 sources, 1 language] (GRYOnline's seven counts the seventh box)
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-011: each theatre video needs a briefcase solution, and the windmill must be powered first.
 > **Cross-system dependency** -- see `dependencies.md` DEP-012: three world-traced puzzles need the windmill blades after the windmill is powered.
@@ -69,5 +69,6 @@ _source: dependencies.md DEP-011, DEP-012, DEP-015 (derived from the files each 
 | [35] | https://www.gry-online.pl/poradniki/the-witness/mapa-wyspy/zf142bf (Polish) | story |
 | [38] | https://stopgame.ru/show/81230/the_witness_prohozhdenie (Russian) | story |
 | [40] | https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 | late-game |
+| [d1] | https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt (every panel and door of the unmodified game, from a community randomizer) | story |
 
 _source: https://thewitness.fandom.com/wiki/Windmill 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]

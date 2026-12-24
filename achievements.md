@@ -1,7 +1,7 @@
 # The Witness -- Achievements
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **stub_source:** Steam (https://steamcommunity.com/achievements/210970)
 **stub_fetched:** 2026-12-09
 **recount:** fresh Steam fetch 2026-12-09
@@ -18,7 +18,7 @@ The console release has its own separate list (table at the end of this file); i
 - **trigger:** Finish the island's last stretch: the light-bridge rooms, the elevator, the ground-floor room puzzle and the timed-door puzzles, then solve the eight pillars (four per side, either side first). A box then rises from the water; entering it and completing a few simple line puzzles closes it, which starts the ending cutscene and unlocks the achievement. A floor line puzzle opens the box again if you want to leave before it ends. Developer description, paraphrased: a one-line note that the game was finished
 - **missable:** no
 - **ponr-window:** n/a; the game places the player back at the start after the ending, so load the last autosave (taken before the box) to keep playing
-- **prereqs:** enough lasers pointed at the Mountain (seven per GRYOnline, GamePressure, the wiki, the speedrun category digest and a Steam answer, eight per TrueAchievements alone; P2 weight: seven; the Desert laser needs the Town reflector turned) and the summit box's three-latch floor puzzle
+- **prereqs:** seven lasers pointed at the Mountain (the Desert laser needs the Town reflector turned) and the summit box's three-latch floor puzzle
 - **vector-binding:** `puzzles/final_area.md` (route), `sections/endings.md` (sequence), `nav/architecture.md` edges E11 to E14 and E18
 - **capture-method:** browser_fetch
 - **confidence:** high
@@ -40,7 +40,7 @@ Skill-bound entries are listed here.
 - **trigger_type:** mastery
 - **trigger:** Complete the Challenge: a timed random sequence in the Caves, started at a record player; finish every stage before the music ends. Developer description, paraphrased: finish the timed challenge
 - **missable:** no
-- **ponr-window:** n/a; repeatable by stopping the music or reloading. Whether the main finish must come first is disputed (the wiki says yes; TrueAchievements treats the two as a fork; P2 weight: not required, a save from before the final elevator is enough). Which moment fires the unlock (the final vault or the code box) is not stated by any source
+- **ponr-window:** n/a; repeatable by stopping the music or reloading. The main finish need not come first. Which moment fires the unlock (the final vault or the code box) is not stated by any source
 - **prereqs:** all 11 lasers pointed at the Mountain (the Desert one via the Town reflector); the Mountain entry latches, light-bridge rooms and elevator; at the statue cavern the second exit on the underside of the summit box solves a screen puzzle that opens a timed door; the cavern puzzle in the middle-top alcove opens a hidden door; the record player; then the first set, the podium maze, four random panels, two colour-panel sets, the invisible maze with two triangle screens and the final two column puzzles
 - **vector-binding:** `puzzles/late_puzzle.md`, `nav/architecture.md` edge E15
 - **capture-method:** browser_fetch

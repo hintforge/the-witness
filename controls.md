@@ -1,7 +1,7 @@
 # The Witness -- Controls
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P1 (2026-12-09), P2 (2026-12-09)
 
 Keybindings, control remaps (PC keyboard and mouse, controller) and accessibility rebinds. Default key and button names were NOT recovered: the guides' control tables lost their key glyphs in text extraction ([Hypothesis -- unverified] for any specific default key). P2 re-read both pages and the glyphs were lost again (GamePressure's Icon column and PCGamingWiki's input table came through as blank cells), so the key and button names stay a gap. Reference numbers resolve in the Sources table at the end.
@@ -18,8 +18,9 @@ _source: https://www.gamepressure.com/thewitness/controls/z8bf79 , https://www.g
 | TrueAchievements lists six actions in glyph form: move the character or the solution line; change the look direction; enter the puzzle selection or solution space; switch to a panel right next to the current one; dash or move faster; dash or move the puzzle line faster (not really needed; the line's control and precision can already be frustrating) | none | [29] |
 | Mouse sensitivity is separate for the camera and the cursor. The in-game screens named "control settings", "keyboard binding settings" and "gamepad binding settings" are listed, which implies remapping exists, but the remap states were lost in extraction | none | [45] |
 | The mouse is the draw tool: panels are drawn by click-and-drag with the cursor (P2 re-read of the same page) | none | [45] |
+| Speedrunners' PC notes name three keys: left click or Space starts drawing mode, and Shift is held to run. Movement is on the usual letter keys, and the current version lets you change every key | none | [d2] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/2 , https://www.pcgamingwiki.com/wiki/The_Witness 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:editorial-en] (the first row; the second and third rows are [Single source -- verify · class:community-wiki])
+_source: https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit , https://www.trueachievements.com/game/The-Witness/walkthrough/2 , https://www.pcgamingwiki.com/wiki/The_Witness 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:editorial-en] (the first row; the second and third rows are [Single source -- verify · class:community-wiki]; the fourth is [Single source -- verify · class:community-wiki])
 
 | Fact | tier | refs |
 |---|---|---|
@@ -42,5 +43,6 @@ No commonly recommended remaps and no accessibility-rebind discussion were found
 | [41] | https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) | none |
 | [43] | https://store.steampowered.com/app/210970/The_Witness/ | none |
 | [45] | https://www.pcgamingwiki.com/wiki/The_Witness | none |
+| [d2] | https://docs.google.com/document/d/1juOzHm_D-33poSXdtiRp14-yMCEAm1pjd-eVrT2DzcY/edit (speedrunners' route document, version 6; its area names give away late places) | none |
 
 _source: https://www.pcgamingwiki.com/wiki/The_Witness 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]

@@ -1,7 +1,7 @@
 # Nav -- Town (z-town)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P2 (2026-12-09)
 
 **Type:** main-story zone (laser area; console achievement "Town")
@@ -25,7 +25,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/17 , http
 
 | # | Gate | tier | refs |
 |---|---|---|---|
-| 1 | Tower cables: the laser is in the centre tower; four cables power doors up the tower and the sections are self-contained, mostly in any order | progression | [15] |
+| 1 | Tower cables: the laser is in the centre tower; four cables open its four doors, one above the other, and the sections are self-contained, mostly in any order (which panel opens which door: `puzzles/town.md`) | progression | [15][d1] |
 | 2 | Cable 1 start: the concrete pier by the water, a translucent blue panel by bright green-yellow trees; the next panel; a crosshair panel with ticks (it resembles the apple tutorial) | progression | [15] |
 | 3 | The building next to it: a door panel with three distinct solutions, all required to power the next panel; its cable leads to the roof | progression | [15] |
 | 5 | Cables 1 and 2: the building behind with blue pillars; its door panel lowers stairs to the roof; a bridge panel to the building opposite; a window with a view; five symmetry panels power the next cable | progression | [15] |
@@ -34,7 +34,7 @@ _source: https://www.trueachievements.com/game/The-Witness/walkthrough/17 , http
 | 8 | Cable 4: the ruined building behind the church; five lower-floor panels lower stairs to one more upstairs panel | progression | [15] |
 | 9 | Climb the tower and flip the laser switch | progression | [15] |
 
-_source: https://www.trueachievements.com/game/The-Witness/walkthrough/17 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+_source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt , https://www.trueachievements.com/game/The-Witness/walkthrough/17 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 
 | # | Gate | tier | refs |
 |---|---|---|---|
@@ -68,5 +68,6 @@ _source: dependencies.md DEP-007, DEP-014 (derived from the files each row cites
 | [31] | https://www.gamepressure.com/thewitness/guide/z8856e | late-game |
 | [40] | https://steamcommunity.com/app/210970/discussions/0/3201496051826557147 | late-game |
 | [43] | https://www.speedrun.com/thewitness/guides/tso34 | progression |
+| [d1] | https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt (every panel and door of the unmodified game, from a community randomizer) | progression |
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/17 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
