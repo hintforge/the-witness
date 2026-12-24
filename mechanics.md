@@ -26,9 +26,9 @@ _source: https://en.wikipedia.org/wiki/The_Witness_(2016_video_game) , https://w
 
 | Where to look | tier | refs |
 |---|---|---|
-| `puzzles/environmental_puzzles.md` | late-game | [1][4] |
+| `puzzles/late_discovery.md` | late-game | [1][4] |
 | `items/briefcases_and_videos.md` | late-game | [8] |
-| `puzzles/the_challenge.md` | story | [5] |
+| `puzzles/late_puzzle.md` | story | [5] |
 | `sections/endings.md` | story | [10][52] |
 
 _source: https://thewitness.fandom.com/wiki/Getting_started , https://thewitness.fandom.com/wiki/Environmental_Puzzles , https://thewitness.fandom.com/wiki/Caves_(Walkthrough) , https://thewitness.fandom.com/wiki/Briefcases 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]

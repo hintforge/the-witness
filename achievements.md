@@ -19,7 +19,7 @@ The console release has its own separate list (table at the end of this file); i
 - **missable:** no
 - **ponr-window:** n/a; the game places the player back at the start after the ending, so load the last autosave (taken before the box) to keep playing
 - **prereqs:** enough lasers pointed at the Mountain (seven per GRYOnline, GamePressure, the wiki, the speedrun category digest and a Steam answer, eight per TrueAchievements alone; P2 weight: seven; the Desert laser needs the Town reflector turned) and the summit box's three-latch floor puzzle
-- **vector-binding:** `puzzles/mountain_and_the_end.md` (route), `sections/endings.md` (sequence), `nav/architecture.md` edges E11 to E14 and E18
+- **vector-binding:** `puzzles/final_area.md` (route), `sections/endings.md` (sequence), `nav/architecture.md` edges E11 to E14 and E18
 - **capture-method:** browser_fetch
 - **confidence:** high
 - **enemy-tier:** 3
@@ -42,13 +42,13 @@ Skill-bound entries are listed here.
 - **missable:** no
 - **ponr-window:** n/a; repeatable by stopping the music or reloading. Whether the main finish must come first is disputed (the wiki says yes; TrueAchievements treats the two as a fork; P2 weight: not required, a save from before the final elevator is enough). Which moment fires the unlock (the final vault or the code box) is not stated by any source
 - **prereqs:** all 11 lasers pointed at the Mountain (the Desert one via the Town reflector); the Mountain entry latches, light-bridge rooms and elevator; at the statue cavern the second exit on the underside of the summit box solves a screen puzzle that opens a timed door; the cavern puzzle in the middle-top alcove opens a hidden door; the record player; then the first set, the podium maze, four random panels, two colour-panel sets, the invisible maze with two triangle screens and the final two column puzzles
-- **vector-binding:** `puzzles/the_challenge.md`, `nav/architecture.md` edge E15
+- **vector-binding:** `puzzles/late_puzzle.md`, `nav/architecture.md` edge E15
 - **capture-method:** browser_fetch
 - **confidence:** medium (the name is unconfirmed by Steam)
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
 - **spoiler:** story
-- **notes:** Boundary call: mastery rather than discovery (the mechanic is announced once reached; executing it well is the achievement). A strategy claim exists in `puzzles/the_challenge.md` (practise on the island's triangle panels; players report 100+ attempts). [Confirmed: 4 sources, 2 languages] [translated from: Polish] for the GRYOnline page.
+- **notes:** Boundary call: mastery rather than discovery (the mechanic is announced once reached; executing it well is the achievement). A strategy claim exists in `puzzles/late_puzzle.md` (practise on the island's triangle panels; players report 100+ attempts). [Confirmed: 4 sources, 2 languages] [translated from: Polish] for the GRYOnline page.
 
 ## Console-only set (reference; not part of the Steam stub count)
 

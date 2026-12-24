@@ -22,8 +22,8 @@ Note: the per-area files here describe what the panels are and how they work; th
 | Pitch, sound, line graphs, bamboo maze | [`jungle.md`](jungle.md) | progression |
 | Zen garden, tree cutout, bonsai, temple doors | [`monastery.md`](monastery.md) | progression |
 | Town houses, tower with three doors, reflecting panel | [`town.md`](town.md) | progression |
-| Summit, statues, light bridges, pillars, the way in to the Mountain | [`mountain_and_the_end.md`](mountain_and_the_end.md) | late-game |
-| Timed sequence with music, record player, the cavern | [`the_challenge.md`](the_challenge.md) | story |
-| Lines you trace in the world itself, black monoliths | [`environmental_puzzles.md`](environmental_puzzles.md) | late-game |
+| Summit, statues, light bridges, pillars, the way in to the Mountain | [`final_area.md`](final_area.md) | late-game |
+| Timed sequence with music, record player, the cavern | [`late_puzzle.md`](late_puzzle.md) | story |
+| Lines you trace in the world itself, black monoliths | [`late_discovery.md`](late_discovery.md) | late-game |
 
 _source: https://thewitness.fandom.com/wiki/Puzzle_elements , https://thewitness.fandom.com/wiki/Getting_started 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language]

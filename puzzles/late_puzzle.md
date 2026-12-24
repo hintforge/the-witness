@@ -2,7 +2,7 @@
 min-enemy-tier: 3
 min-puzzle-tier: 3
 ---
-# The Challenge and the Caves -- The Witness
+# A late puzzle and the area around it -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-15

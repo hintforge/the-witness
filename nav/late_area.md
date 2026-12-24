@@ -2,7 +2,7 @@
 min-enemy-tier: 3
 min-puzzle-tier: 3
 ---
-# Nav -- Caves (z-caves)
+# Nav -- A late area
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-09
@@ -12,7 +12,7 @@ min-puzzle-tier: 3
 **Linear?:** no
 **Chapter:** none (open world)
 
-Entry is past the fork in the final cavern described in `nav/mountain.md`. Every cave exit or door on the island is opened from inside, and each shows a lock panel on the cave side. Every row here is story tier: the zone, how to reach it and what it leads to are withheld discoveries. Puzzle detail is in `puzzles/the_challenge.md`. Reference numbers resolve in the Sources table at the end.
+Entry is past the fork in the final cavern described in `nav/mountain.md`. Every cave exit or door on the island is opened from inside, and each shows a lock panel on the cave side. Every row here is story tier: the zone, how to reach it and what it leads to are withheld discoveries. Puzzle detail is in `puzzles/late_puzzle.md`. Reference numbers resolve in the Sources table at the end.
 
 ## Entry and outgoing edges
 

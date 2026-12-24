@@ -2,7 +2,7 @@
 min-enemy-tier: 2
 min-puzzle-tier: 2
 ---
-# Puzzles traced in the world itself -- The Witness
+# A late discovery -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-15
@@ -14,7 +14,7 @@ This whole file is a withheld discovery: the game never says these puzzles exist
 
 | Fact | tier | refs |
 |---|---|---|
-| The game never says these puzzles exist. Panels and the cable chain train the player to see circle-and-line shapes; players notice a river and round pool from the Mountain summit, or a line in the geography, architecture, clouds, shadows or sand. "Once you've seen one you begin to see them everywhere" | late-game | [51][1][37] |
+| Environmental puzzles, traced in the world itself: the game never says they exist. Panels and the cable chain train the player to see circle-and-line shapes; players notice a river and round pool from the Mountain summit, or a line in the geography, architecture, clouds, shadows or sand. "Once you've seen one you begin to see them everywhere" | late-game | [51][1][37] |
 | Rules: a path starts at a large circle and ends at a half circle; the whole path must be brought into view as one unbroken line from your viewpoint (near and far parts allowed); the whole path is one colour; no panel is needed. A solved one sends a flash of light to the nearest corresponding monolith | late-game | [1][37] |
 | Six black monoliths (Desert, River, Monastery, Tree House, Quarry, Town on the wiki); each face shows columns of symbols, and the column count is the number of these puzzles in the area that side faces. A monolith turns white when all of its puzzles are found | late-game | [1][37] |
 | Total: 135, tracked on the Load Game screen as "523 +135 +6" (panels solved, these puzzles, monoliths). The six monolith pages sum to 135 (20 + 28 + 20 + 23 + 14 + 30) | late-game | [4][49][11][12][13][14][15][16] |

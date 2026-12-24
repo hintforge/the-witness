@@ -12,7 +12,7 @@ min-puzzle-tier: 2
 **Linear?:** yes
 **Chapter:** none (open world)
 
-Names: Mountain (all sources), "Gora" (GRYOnline). Rows carry a `tier`; a row above the player's puzzle tier is not shown, and most rows are late-game or higher. Reference numbers resolve in the Sources table at the end. Puzzle solutions inside are in `puzzles/mountain_and_the_end.md`.
+Names: Mountain (all sources), "Gora" (GRYOnline). Rows carry a `tier`; a row above the player's puzzle tier is not shown, and most rows are late-game or higher. Reference numbers resolve in the Sources table at the end. Puzzle solutions inside are in `puzzles/final_area.md`.
 
 ## Entry and outgoing edges
 

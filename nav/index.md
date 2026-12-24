@@ -35,7 +35,7 @@ Rows carry a `tier` (the `spoiler:` vocabulary): the tier of the strictest name 
 | [`windmill.md`](windmill.md) | z-wind | yes | late-game | research-integrated (P2) |
 | [`shipwreck.md`](shipwreck.md) | z-ship | yes | late-game | research-integrated (P2) |
 | [`lake_group.md`](lake_group.md) | z-lake (Lake, River, Peninsula, The Bay) | no | late-game | research-integrated (P2) |
-| [`caves.md`](caves.md) | z-caves | no | story | research-integrated (P2) |
+| [`late_area.md`](late_area.md) | z-caves | no | story | research-integrated (P2) |
 
 _source: https://www.trueachievements.com/game/The-Witness/walkthrough/4 , https://thewitness.fandom.com/wiki/Caves 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:editorial-en]
 

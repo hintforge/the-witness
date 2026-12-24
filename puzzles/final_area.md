@@ -2,7 +2,7 @@
 min-enemy-tier: 2
 min-puzzle-tier: 2
 ---
-# The Mountain and its interior -- The Witness
+# Final area -- The Witness
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-15
