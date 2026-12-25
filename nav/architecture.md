@@ -362,7 +362,7 @@ _source: https://thewitness.fandom.com/wiki/Entry_Area , https://thewitness.fand
 
 | # | Lock location | Key required | Key source | Visible before key? | Notes | tier | refs |
 |---|---|---|---|---|---|---|---|
-| 9 | Boat (all docks) | The boat panel at the Quarry boathouse, the Jungle beach, the Marsh or the Treehouse; the Glass Factory and Town panels only after one of those | z-quarry, z-swamp, the Jungle beach, z-tree | the summon panel is visible | | none | [d1][p2-10][p2-33][p2-35][p2-38] |
+| 9 | Boat (all docks) | The boat panel at the Quarry boathouse, the Jungle beach, the Marsh or the Treehouse; the Glass Factory and Town panels only after one of those | z-quarry, z-swamp, the Jungle beach, z-tree | the summon panel is visible | | progression | [d1][p2-10][p2-33][p2-35][p2-38] |
 | 17 | z-mount: the end box | At least seven lasers lit | all laser areas | yes (the box is visible; its switch is "fully visible" after seven lasers) | | late-game | [p2-3][p2-22][p2-31][p2-35][p2-44][d1][d2] |
 | 17b | z-mount: the floor panel after the box | Three further locks on the floor panel | z-mount | yes | | late-game | [p2-3][p2-22][p2-31][p2-35][p2-44] |
 | 28 | The seventh box (no film code; it shuts the entry gate, row 26) | No lock of its own: it stands in the tunnels behind the triangle-panel door at the back of the Challenge room | z-caves | no | the same tunnels open the shortcuts to the Desert, the Windmill and the Town | story | [p2-29][d1][d2] |

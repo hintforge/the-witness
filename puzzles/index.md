@@ -30,7 +30,7 @@ _source: https://thewitness.fandom.com/wiki/Puzzle_elements , https://thewitness
 
 ## Panels per area
 
-Every panel that exists in the area, laser panels included, stray ones that belong to no area left out. The sum is higher than the save screen's 523, because some panels do not count (it is not recorded which).
+Every panel that exists in the area, laser panels included. A few stray panels that are not part of an area's own puzzles are left out of its row and counted in rows of their own at a higher tier. All the rows together are higher than the save screen's 523, because some panels do not count (it is not recorded which).
 
 | Area | Panels | tier | refs |
 |---|---|---|---|
@@ -63,11 +63,13 @@ _source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/d
 | Windmill and cinema | 12 | late-game | [d1] |
 | Mountain, outside | 6 | late-game | [d1] |
 | Mountain, inside | 56 | late-game | [d1] |
+| Discarded panels, left out of the rows above: one each in the room behind the fort, the Glass Factory, the Desert, the Quarry, the Keep, the Shipwreck, the cinema, the Jungle, the outside of the Mountain and its elevator; two each in the Town and the Treehouse | 14 | late-game | [d1] |
 
 _source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Single source -- verify · class:datamining]
 
 | Area | Panels | tier | refs |
 |---|---|---|---|
 | Caves, Challenge and tunnels | 75 | story | [d1] |
+| The panel by the seated statue at the bottom of the Mountain, left out of the Mountain row | 1 | story | [d1] |
 
 _source: https://github.com/ArchipelagoMW/Archipelago/blob/main/worlds/witness/data/WitnessLogicVanilla.txt 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:datamining]
